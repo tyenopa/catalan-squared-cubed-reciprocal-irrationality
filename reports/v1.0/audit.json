@@ -1,0 +1,1336 @@
+{
+  "mode": "strict",
+  "source_only": false,
+  "source_files": 18,
+  "sorry_count": 0,
+  "sorry_by_file": {},
+  "declaration_inventory": [],
+  "main_sha256": "5274756aaec9da6c0e78892bddfd73993695b569aede7505de26669dc1cbbdb0",
+  "main_unchanged_from_M0": false,
+  "main_matches_lock": true,
+  "public_statements_sha256": {
+    "summable_inv_catalan_sq": "02f8c08e2f96d8bcfed522f400126be6d2980588d20832d9a85a694c0d1f5dd7",
+    "irrational_sum_inv_catalan_sq": "a1dc0d968bba259c403e6769ffe801f59adcd8f392efaabade1be551c09037b5",
+    "summable_inv_catalan_cube": "89740039e38ea78537179e6d6d8fa600703ef3ff2c66199a0b6994b98a2f9f33",
+    "irrational_sum_inv_catalan_cube": "7750c7bad18d850ff02a6036ba6d6ceefa6c87e64abf9ebfbf964559a5d53742"
+  },
+  "audited_declarations_count": 279,
+  "axioms_seen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declaration_axioms": {
+    "CatalanIrrationality.A1_half_factorial_and_stirling": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.A2_U_telescoping": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.A3_U_base_size": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.A4_residue_upper_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.A5_simple_pole_sum_and_sign": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.A6_double_sum_upper_and_exchange": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.A7_leading_band_s3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.A8_beta_moment_identity_s2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.A9_leading_band_s2_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.A10_nonzero_and_analytic_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddDoubleFact_pos": [
+      "propext"
+    ],
+    "CatalanIrrationality.oddDoubleFact_odd": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddDoubleFact_succ": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddDoubleFact_add_prod": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.factorial_mul_centralBinom": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.fallingProd_mul_factorial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.factorial_eq_mul_prod_Icc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.succ_cube_le_eight_mul_two_pow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.two_pow_le_centralBinom": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.catalan_cast_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.summable_poly_centralBinom": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.B1_param_identities": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.B2_summable_and_reduction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.W_rat_cast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.bTerm_cast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.my_summable_finset_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.my_tsum_finset_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.B3_gcd_and_series": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.qCoeff_bTerm_to_diffPoly": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.B4a_alternating_binom_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.natDegree_prod_linear_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.B4b_diffPoly_degree_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.fwdDiff_poly_degree_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.fwdDiff_iter_poly_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.B4c_fwdDiff_alternating_sum_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.B4_pade_vanishing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.localJet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.localJet_natDegree_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.localJet_dvd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.isCoprime_X_sub_C_pow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.localJet_top_coeff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.algebraic_sum_of_residues": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.deriv_div_eq_logDeriv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.poly_logDeriv1_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.poly_logDeriv2_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.poly_logDeriv1_prod": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.poly_logDeriv2_prod": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.localJet_top_coeff_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.B5_algebraic_residue_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.floor_two_mul_sub_floor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.nat_div_eq_floor_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.sum_m_eq_M": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.floor_eq_zero_of_nonneg_of_lt_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.V1_Phi_periodicity_and_legendre": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.V2_gcd_valuation_all_primes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.floor_sub_floor_sub_eq_ite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.floor_sub_eq_floor_sub_ite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.Phi_val_eq_fract_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.mu_tab_rat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.mu_tab_val_eq_rat_on_Ico": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.phiLines": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.insertByKey_perm": [
+      "propext"
+    ],
+    "CatalanIrrationality.sortByKey_perm": [
+      "propext"
+    ],
+    "CatalanIrrationality.tGrid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.evalStepList": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.evalStepList_perm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.evalStepList_prefix_of_sorted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.evalStepList_eq_take_at": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.Phi_val_eq_evalStepList": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.checkPoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.checkOpenInterval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.checkGrid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.checkGrid_s2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.checkGrid_s3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.pairwise_of_adj": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.base_mList_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.checkPoint_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.affine_interp_gt_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.checkOpenInterval_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.mu_tab_val_sound_aux": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.abs_mul_fract_sub_int_gt_inv_p": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.V3_gcd_valuation_large_primes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.V4_mu_table_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.V5_excluded_primes_log_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.foldl_snd_le": [
+      "propext"
+    ],
+    "CatalanIrrationality.mu_tab_val_le_39": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.abs_h_step_le_42": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.multiplicity_prod_prime_pow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.multiplicity_D_den_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.nat_log_mul_log_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.V6_E_arith_lower_by_prime_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.foldl_snd_eq_head_of_all_gt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.foldl_snd_cons_of_nonempty": [
+      "propext"
+    ],
+    "CatalanIrrationality.mu_tab_foldl_eq_jumps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.mu_tab_val_eq_jumps_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.indFrac": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.indFrac_intervalIntegrable_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.indFrac_integral_eq_tsum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.c_step_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.V7_h_step_properties_and_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.harmonic_sum_ge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.odd_harmonic_avg_tendsto": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.sum_log_div_n_mul_sqrt_bdd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.M4_odd_E_arith_log_average_liminf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.V8_AVG_infinitely_many_good_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.Case.d": [
+      "propext"
+    ],
+    "CatalanIrrationality.Case.m": [
+      "propext"
+    ],
+    "CatalanIrrationality.W_rat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.W_poly": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.W_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.bTerm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.S_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.xi_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.fallingProd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.qCoeff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.gcdCoeff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.QCoeff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.Q_eval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.P_eval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.cCoeff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.L_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.diffPoly": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.poleOrder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.U_reg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.U_logDeriv1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.U_logDeriv2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.R_rat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.D_den": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.binDigitSum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.Phi_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.phi_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.mu_table": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.mu_tab_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.mu_jumps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.c_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.h_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.E_arith": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.G_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.ell": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.Psi": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.rho": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.H_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.A_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.Bstar_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.G_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.A_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.Bstar_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.Psi_m1_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.betaZ_num": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.betaV_num": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.T_moment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.qLin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.pLin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.binDigitSum_two_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.binDigitSum_le_log_add_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.padicValNat_two_centralBinom": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.qCoeff_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.fallingProd_eq_choose_mul_factorial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddDoubleFact_mul_two_pow_mul_factorial": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddDoubleFact_val_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.multiplicity_prod": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.padicValInt_qCoeff_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.padicValInt_QCoeff_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.D1_two_adic_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.D2_odd_prime_centralBinom_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddDoubleFact_dvd_of_odd_prime_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddDoubleFact_val_eq_zero_of_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddDoubleFact_val_le_one_of_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.D3_large_prime_cancellation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.rat_den_eq_one_of_padicValRat_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.padicValRat_sum_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.D_den_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.D_den_val_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.D_den_val_odd_case1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.D_den_val_odd_case2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.D_den_val_odd_case3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.W_rat_nat_nonneg_padicVal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.W_rat_nat_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.D4_denominators_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "summable_inv_catalan_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "irrational_sum_inv_catalan_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "summable_inv_catalan_cube": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "irrational_sum_inv_catalan_cube": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.theta_eq_sum_range_primes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.M1_chebyshev_theta_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.log_eq_sum_multiplicity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.log_factorial_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.geom_tail_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.log_le_two_mul_sqrt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.summable_log_div_mul_pred": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.sum_log_div_p_mul_pred_bdd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.sum_log_div_p_sq_bdd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.M2_mertens_first": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddLogAvg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.indOpen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.indPt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddLogAvg_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddLogAvg_smul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddLogAvg_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddLogAvg_congr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.harmonic_sum_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.odd_inv_sq_telescope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.odd_sum_Ioo_eq_Ico": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.odd_sum_Ioo_approx": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.odd_inv_sq_all_le_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddLogAvg_indOpen_tendsto": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.oddLogAvg_indPt_tendsto": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.list_pairwise_lt_get": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.interval_partition_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.M3_odd_logarithmic_average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.logBoundSpec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.roundDown30": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.roundUp30": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.logUnitEnclose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.logEnclose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.roundDown30_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.le_roundUp30": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.logUnitEnclose_go_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.logUnitEnclose_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.hasDerivAt_log_artanh_diff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.log_artanh_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.logUnitEnclose_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.N1_log_rat_enclosure_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.digamma_term_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.digamma_summable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.digamma_tsum_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.G_lower_rat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.G_lower_rat_ok_s2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.G_lower_rat_ok_s3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.N2_G_lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.hasDerivAt_ell": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.continuous_ell": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.N3_Psi_deriv_and_tail_decrease": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.intervalAdd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.intervalScale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.ellEnclose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.psiEnclose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.intervalAdd_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.intervalNeg_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.intervalScale_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.ellEnclose_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.psiEnclose_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.rhoBounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.rhoBounds_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.checkLeaf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.checkBisect": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.continuous_Psi": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.checkLeaf_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.checkBisect_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.cert_s2_5_6": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.cert_s2_6_7": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.cert_s2_m1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.cert_s3_13_14": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.cert_s3_14_15": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.cert_s3_15_16": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.cert_s3_m1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.Psi_tail_antitone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.N4_Psi_sup_and_endpoint_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.N5_key_inequalities": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.T1_integer_linear_form_factorization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.T2_unbounded_odd_exponential_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.T3_irrational_xi_and_S": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CatalanIrrationality.insertByKey": [],
+    "CatalanIrrationality.sortByKey": [],
+    "CatalanIrrationality.Case.s": [],
+    "CatalanIrrationality.Case.D": [],
+    "CatalanIrrationality.Case.dList": [],
+    "CatalanIrrationality.Case.mList": [],
+    "CatalanIrrationality.Case.d1": [],
+    "CatalanIrrationality.Case.ds": [],
+    "CatalanIrrationality.Case.m1": [],
+    "CatalanIrrationality.Case.m2": [],
+    "CatalanIrrationality.Case.ms": [],
+    "CatalanIrrationality.Case.M": [],
+    "CatalanIrrationality.Case.B": [],
+    "CatalanIrrationality.Case.dStar": [],
+    "CatalanIrrationality.Case.J": [],
+    "CatalanIrrationality.oddDoubleFact": [],
+    "CatalanIrrationality.intervalNeg": []
+  },
+  "sorry_dependent_declarations": [],
+  "axiom_query_exit_code": 0,
+  "errors": []
+}

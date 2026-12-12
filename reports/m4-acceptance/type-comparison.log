@@ -1,0 +1,8 @@
+M0 complete #check output SHA-256: 5225200b7b27a2906550c106e273ca1254f2ef15d9d1d2cdbc52d6ef566cc092
+M4 complete #check output SHA-256: 8026172ef005862b9321481548c3bdd9fae45df3bf536ff403747ff3b630c886
+Type outputs unchanged: 45
+Type output changed in M1 (only): CatalanIrrationality.N1_log_rat_enclosure_sound
+M0 CatalanIrrationality.N1_log_rat_enclosure_sound (x : ℚ) (hx : 0 < x) (K : ℕ) :
+  ∃ I, CatalanIrrationality.logBoundSpec x I ∧ I.hi - I.lo ≤ 1 / 2 ^ K
+M4 CatalanIrrationality.N1_log_rat_enclosure_sound (x : ℚ) (hx : 0 < x) (K : ℕ) :
+  CatalanIrrationality.logBoundSpec x (CatalanIrrationality.logEnclose x K)

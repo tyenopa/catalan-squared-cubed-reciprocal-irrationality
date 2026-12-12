@@ -1,0 +1,7 @@
+'summable_inv_catalan_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'irrational_sum_inv_catalan_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'summable_inv_catalan_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'irrational_sum_inv_catalan_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanIrrationality.T1_integer_linear_form_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanIrrationality.T2_unbounded_odd_exponential_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanIrrationality.T3_irrational_xi_and_S' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,24 @@
+{
+  "export_file_path": "m4.export.ndjson",
+  "use_stdin": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "unsafe_permit_all_axioms": false,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": [
+    "summable_inv_catalan_sq",
+    "irrational_sum_inv_catalan_sq",
+    "summable_inv_catalan_cube",
+    "irrational_sum_inv_catalan_cube",
+    "CatalanIrrationality.T1_integer_linear_form_factorization",
+    "CatalanIrrationality.T2_unbounded_odd_exponential_decay",
+    "CatalanIrrationality.T3_irrational_xi_and_S"
+  ],
+  "pp_to_stdout": true,
+  "print_success_message": true
+}

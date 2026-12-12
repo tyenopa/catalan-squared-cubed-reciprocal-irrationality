@@ -1,0 +1,6 @@
+Independent print results matched strict audit for all seven targets.
+Independent Audit.olean SHA-256: 72e1a56b0c88366c753a0b186cd1247ceffa7092c76507fb68eca5126c00d345
+All individually audited declarations occur in the independent Lean inventory: 279
+Additional declarations (including generated declarations): 1343
+Additional private-name declarations: 360
+Explicit source private declarations individually covered: 97

@@ -1,0 +1,401 @@
++ root=<workdir>
++ base=<workdir>/work/m4-acceptance
++ out=<workdir>/outputs/m4-acceptance
++ export PATH=<PATH>
++ PATH=<PATH>
++ cd <workdir>/work/m4-acceptance/fresh/CatalanIrrationalityLean
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ grep -q '^lake build exit: [1-9]' <workdir>/outputs/m4-acceptance/build.log
++ sleep 4
++ test '!' -f .lake/build/lib/lean/CatalanIrrationalityLean/Main.olean.hash
++ set +e
++ python3 scripts/audit.py --strict --output-dir reports/independent
++ code=0
++ set -e
++ printf 'strict audit exit: %d\n' 0
+strict audit exit: 0
++ cp reports/independent/audit.json reports/independent/axioms.log <workdir>/outputs/m4-acceptance/
++ mv Audit.lean <workdir>/work/m4-acceptance/ScriptGeneratedAudit.lean
++ cp <workdir>/work/m4-acceptance/Audit.lean Audit.lean
++ cp Audit.lean <workdir>/outputs/m4-acceptance/Audit.lean
++ set +e
++ lake env lean -o <workdir>/work/m4-acceptance/IndependentAudit.olean Audit.lean
++ example_status=0
++ lake env lean <workdir>/work/m4-acceptance/CompareTypes.lean
++ types_status=0
++ set -e
++ printf 'Independent Audit.lean compile exit: %d\nM4 #check exit: %d\n' 0 0
+Independent Audit.lean compile exit: 0
+M4 #check exit: 0
++ test 0 -eq 0
++ test 0 -eq 0
++ test 0 -eq 0

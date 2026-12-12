@@ -1,0 +1,1444 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{float,graphicx,listings}
+\lstdefinestyle{verificationcode}{
+  basicstyle=\footnotesize\ttfamily,columns=fullflexible,keepspaces=true,
+  showstringspaces=false,xleftmargin=0.5em}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={An elementary proof of the irrationality of the squared and cubed reciprocal Catalan sums},pdfauthor={}}
+\emergencystretch=2.5em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}[section]
+\numberwithin{table}{section}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Res}{\operatorname*{Res}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\binomc}[1]{\tbinom{2#1}{#1}}
+
+\title[An elementary proof for two reciprocal Catalan sums]{An elementary proof of the irrationality of the squared and cubed reciprocal Catalan sums}
+\author{}
+\date{December 11, 2026 --- v4}
+\subjclass[2020]{Primary 11J72; Secondary 33C20, 41A21}
+\keywords{Catalan numbers, irrationality, Pad\'e-type approximants}
+
+\begin{document}
+
+\begin{abstract}
+We prove that $S_2=\sum_{m\ge0}C_m^{-2}$ and $S_3=\sum_{m\ge0}C_m^{-3}$, where
+$C_m=\frac1{m+1}\binom{2m}{m}$ are the Catalan numbers, are irrational.
+The proof is of Ap\'ery type: explicit Pad\'e-type approximants with integer
+coefficients, an arithmetic saving coming from the greatest common divisor of
+their coefficients (evaluated with the prime number theorem), and residue
+calculus for one explicit rational function. The finitely many numerical
+inequalities used are checked by a short script in exact rational and interval
+arithmetic. The prime number theorem can be replaced by the estimates of
+Chebyshev and Mertens (Remark~\ref{rem:nopnt}).
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+For the Catalan numbers $C_m=\frac1{m+1}\binom{2m}{m}$ the sum
+$\sum_{m\ge0}C_m^{-1}=2+\frac{4\sqrt3\,\pi}{27}$ has a classical closed form
+\cite{AGJMV,AFG}. We consider the sums $S_s:=\sum_{m\ge0}C_m^{-s}$ for $s=2,3$.
+
+\begin{theorem}\label{thm:main}
+$S_2$ and $S_3$ are irrational.
+\end{theorem}
+
+Nesterenko~\cite{Nesterenko} and David, Hirata-Kohno and
+Kawashima~\cite{DHK22,DHK26} studied Hermite--Pad\'e approximants to
+generalized hypergeometric functions. The approximants here use the same
+type II principle of cancelling coefficients in a product of a
+hypergeometric series and a polynomial. The construction below uses
+explicit factorial products and a partial-fraction identity; the
+denominator and non-vanishing arguments are specific to the two values.
+The related manuscript~\cite{CentralBinomial} treats the unweighted
+reciprocal central binomial square sum at $z=1/16$. For $S_2$, the
+reduction below instead uses the weight $1+4m$.
+
+For $s=2,3$, let $\theta=z\,d/dz$ and
+$H_s(z)={}_{s+1}F_s(1,\ldots,1;\tfrac12,\ldots,\tfrac12;z)$.
+Then $\xi_s=(W_s(\theta)H_s)(4^{-s})$. The direct hypergeometric
+specialization fails the upper-parameter hypothesis in
+\cite[Theorem~2.1]{DHK22} and \cite[Theorem~2.3]{DHK26}, since all
+upper parameters are $1$. The general coefficient-ratio criteria
+in \cite[Theorem~6.1]{DHK22} and \cite[Theorem~6.3]{DHK26} also
+fail their positivity test for the natural data
+$A(X)=(X+1)^s$, $B(X)=(X-\tfrac12)^s$, and evaluation point $4^{-s}$.
+Indeed, for $(\alpha,\beta)=(1,4^s)$ the real-place criterion
+is bounded above by $s\log4$ minus
+\[
+s\log2+s\left(\log(s+1)+s\log\frac{s+1}{s}\right),
+\]
+which is negative for both $s=2$ and $s=3$. These tests address
+the direct specializations. To the best of our knowledge no earlier
+proof for either Catalan sum has been identified, subject to further
+bibliographic verification.
+
+\subsection{Reduction}
+Fix $s\in\{2,3\}$ and put $b_m:=\binomc{m}^{-s}$. From
+$\binom{2m+2}{m+1}=\frac{2(2m+1)}{m+1}\binomc{m}$ we get
+$(m+1)^s b_m=2^s(2m+1)^s b_{m+1}$. Summing over $m\ge0$ and subtracting the
+result from $4^sS_s=\sum 4^s(m+1)^sb_m$ gives
+$(4^s-1)S_s=(-2)^s+\sum_{m\ge0}\bigl(4^s(m+1)^s-2^s(2m-1)^s\bigr)b_m$, that is,
+with $W_2(x):=1+4x$ and $W_3(x):=1+2x+4x^2$,
+\begin{equation}\label{eq:red}
+15\,S_2=4+12\,\xi_2,\qquad 63\,S_3=-8+72\,\xi_3,\qquad
+\xi_s:=\sum_{m\ge0}W_s(m)\binom{2m}{m}^{-s}.
+\end{equation}
+So it suffices to prove that $\xi_2,\xi_3\notin\Q$. We write $W=W_s$.
+
+\subsection{Strategy}
+Following Ap\'ery and Beukers \cite{Ap,Be}, we construct integers $q_n,p_n$ for which $q_n\xi_s-p_n$
+tends to zero and is eventually nonzero along odd $n$. The linear form factors as
+\[
+q_n\xi_s-p_n=e^{-nE_s(n)}\cdot\frac{g_nL_n(4^{-s})}{(n!)^M}.
+\]
+The arithmetic and analytic parts are treated in
+Sections~\ref{sec:arith} and~\ref{sec:anal}, respectively. With the constants
+in Table~\ref{tab:const}, we show
+\[
+ \liminf E_s(n)\ge G_s-d^*,\qquad
+ \limsup\frac1n\log\left|\frac{g_nL_n(4^{-s})}{(n!)^M}\right|\le A_s.
+\]
+The proof works because $G_s-d^*>A_s$.
+
+\begin{table}[H]
+\centering
+\caption{The parameters and the three constants (proved bounds, \S\ref{sec:num}).}
+\label{tab:const}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcc}
+\toprule
+& $s=2$ & $s=3$\\
+\midrule
+$(d_1,\dots,d_s;\,D;\,m_1,\dots,m_s)$ & $(4,3;\,4;\,5,6)$ & $(11,10,9;\,12;\,13,14,15)$\\
+arithmetic constant $G_s$ & $\ge 12.4946$ & $\ge 87.5052$\\
+denominator constant $d^*$ & $10$ & $35$\\
+analytic constant $A_s$ & $\le 1.5131$ & $\le 52.3274$\\
+\midrule
+$G_s-d^*-A_s$ & $\ge 0.981$ & $\ge 0.177$\\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+All logarithms are natural. For a prime $p$, $v_p$ denotes the valuation
+on $\Q$, normalized by $v_p(p)=1$, with $v_p(0)=+\infty$. The rising factorial is
+$(a)_k=\prod_{j=0}^{k-1}(a+j)$. Empty products equal one, and we use
+$0\log 0=0$.
+
+\section{The approximants}\label{sec:approx}
+
+Fix $s\in\{2,3\}$ and the parameters of Table~\ref{tab:const}. They satisfy
+$d_1>\dots>d_s$, $m_1<\dots<m_s$, $m_1=D+1$, $D$ even and
+$\sum_i(m_i-d_i)=D$; put $M:=\sum_i m_i$ ($M=11$, resp.\ $42$),
+$B_2:=6$, $B_3:=12$. For $n\ge1$ let $J:=d_sn+1$ and, for $0\le j\le J$,
+\begin{equation}\label{eq:q}
+q_j:=(-1)^j\binom{Dn}{j}2^{sj}\prod_{i=1}^s\frac{(d_in+1)!}{(d_in+1-j)!}
+\prod_{i=1}^s(2m_in-2j-1)!!,
+\end{equation}
+where $(2r-1)!!=1\cdot3\cdots(2r-1)$. Let $g_n:=\gcd_j q_j$, $Q_j:=q_j/g_n\in\Z$,
+$Q_n(z):=\sum_{j\le J}Q_jz^j$ and $F(z):=\sum_{m\ge0}W(m)b_m(4^sz)^m$, so that
+$\xi_s=F(4^{-s})$. Let $P_n(z)$ be the part of degree $\le Dn$ of $Q_n(z)F(z)$
+and $L_n:=Q_nF-P_n$. At $z=4^{-s}$,
+\begin{equation}\label{eq:L}
+L_n(4^{-s})=\sum_{k>Dn}c_k,\qquad c_k:=\sum_{j=0}^{J}Q_j4^{-sj}W(k-j)\,b_{k-j}.
+\end{equation}
+
+\begin{lemma}\label{lem:res}
+For $k>Dn$ let
+\[
+\begin{gathered}
+ A_{i,k}(z):=\prod_{u=d_in+2}^{k}(u-z),\\
+ H_{i,k}(z):=\begin{cases}
+ \prod_{u=k}^{m_in-1}(2u+1-2z), & k\le m_in,\\[2pt]
+ \prod_{u=m_in}^{k-1}(2u+1-2z)^{-1}, & k>m_in.
+ \end{cases}
+\end{gathered}
+\]
+\begin{equation}\label{eq:G}
+G_k(z):=\frac{2^{-sk}\,W(k-z)\prod_{i=1}^s(d_in+1)!\,A_{i,k}(z)H_{i,k}(z)}
+{\prod_{j=0}^{Dn}(z-j)}.
+\end{equation}
+Then $c_k=0$ for $Dn<k\le m_1n$, and for $k>m_1n$
+\begin{equation}\label{eq:ck}
+g_nc_k=\sum_{t=m_1n}^{k-1}R(k,t),\qquad R(k,t):=-(Dn)!\,\Res_{z=t+1/2}G_k(z).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For $0\le j\le J$ one has $A_{i,k}(j)=\frac{(k-j)!}{(d_in+1-j)!}$ and
+$H_{i,k}(j)=\frac{(2m_in-2j-1)!!}{(2k-2j-1)!!}$ in both cases. Since
+$b_m=2^{-sm}\bigl(m!/(2m-1)!!\bigr)^s$ and, $Dn$ being even,
+$\prod_{\ell\ne j}(j-\ell)=(-1)^j(Dn)!/\binom{Dn}{j}$, comparison with
+\eqref{eq:q} gives $g_nQ_j4^{-sj}W(k-j)b_{k-j}=(Dn)!\Res_{z=j}G_k$. For
+$J<j\le Dn$ we have $d_sn+2\le j\le k$, so $A_{s,k}(j)=0$ and
+$\Res_{z=j}G_k=0$. Hence $g_nc_k=(Dn)!\sum_{j=0}^{Dn}\Res_{z=j}G_k$. The
+numerator degree minus denominator degree, before division by
+$\prod_{j=0}^{Dn}(z-j)$, is
+$(s-1)+\sum_i\bigl((k-d_in-1)+(m_in-k)\bigr)=Dn-1$. Thus $G_k(z)=O(z^{-2})$ at infinity and the residues of $G_k$ add up to $0$. Its other poles are the
+points $t+\frac12$ with $m_1n\le t\le k-1$, which come from the $H_{i,k}$ with
+$k>m_in$; there are none if $k\le m_1n$.
+\end{proof}
+
+\begin{lemma}\label{lem:den}
+Let
+\[
+\begin{aligned}
+ \mathcal D_n&:=2^{2s(\lfloor\log_2(Dn+1)\rfloor+1)}
+ \prod_{3\le p\le\sqrt{2Dn}}p^{s\lfloor\log_p(2Dn)\rfloor}\\
+ &\qquad{}\times\prod_{\sqrt{2Dn}<p\le d_1n+1}p^{s}
+ \prod_{d_1n+1<p\le B_sn}p^{s-1}.
+\end{aligned}
+\]
+Then $\mathcal D_nQ_n(4^{-s})$ and $\mathcal D_nP_n(4^{-s})$ are integers.
+\end{lemma}
+
+\begin{proof}
+We have
+$P_n(4^{-s})=\sum_{m=0}^{Dn}W(m)b_m\sum_{j\le\min(J,Dn-m)}Q_j4^{-sj}$.
+
+\emph{$p=2$.} $q_0=\prod_i(2m_in-1)!!$ is odd, so $g_n$ is odd. By Legendre's
+formula $v_2(N!/(N-j)!)=j+\sigma(N-j)-\sigma(N)$, with $\sigma$ the binary digit
+sum, so $v_2(Q_j)-2sj\ge-\sum_i\sigma(d_in+1)\ge-s(\lfloor\log_2(Dn+1)\rfloor+1)$.
+By Kummer, $v_2\binomc m=\sigma(m)\le\lfloor\log_2(Dn+1)\rfloor+1$ for $m\le Dn$.
+
+\emph{Odd $p$.} As $Q_j\in\Z$, only the $b_m$ matter. Always
+$v_p\binomc m\le\lfloor\log_p(2Dn)\rfloor$, which settles $p\le\sqrt{2Dn}$; for
+$p>\sqrt{2Dn}$ we have $v_p\binomc m\le1$, with equality only if $2m\ge p$,
+which settles $p\le d_1n+1$ and $p>2Dn$. Let $d_1n+1<p\le2Dn$. Then
+$p^2>2m_sn$. If $v_p\binomc m=1$, then $m\ge\frac{p+1}2$, so the relevant $j$
+satisfy $j\le Dn-\frac{p+1}2$, hence $m_in-j\ge n+\frac{p+1}2>\frac p2$ and
+$p\mid(2m_in-2j-1)!!$ for every $i$. Thus $v_p(q_j)\ge s$ and
+$v_p(Q_j)\ge s-v_p(g_n)\ge s-v_p(q_J)$. It remains to see that $v_p(q_J)=0$ for
+$p>B_sn$ and $v_p(q_J)\le s-1$ for $d_1n+1<p\le B_sn$. In $q_J$ the factors
+$(d_in+1)!/(d_in+1-J)!$ are prime to $p$; $\binom{Dn}{J}$ contributes at most
+$1$, and only if $p\le Dn$; $(2m_in-2J-1)!!$ contributes at most $1$, and only
+if $p<2(m_in-J)$. The numbers $2(m_in-J)$ are $4n-2,\,6n-2$ for $s=2$ and
+$8n-2,\,10n-2,\,12n-2$ for $s=3$, which gives the claim.
+\end{proof}
+
+\section{The arithmetic factor}\label{sec:arith}
+
+For real $u$ and $\alpha$ put
+\[
+\begin{aligned}
+ \Phi_s(\alpha,u):={}&\lfloor Du\rfloor-\lfloor\alpha\rfloor-\lfloor Du-\alpha\rfloor
+ +\sum_i\bigl(\lfloor d_iu\rfloor-\lfloor d_iu-\alpha\rfloor\bigr)\\
+ &+\sum_i\bigl(\lfloor2m_iu-2\alpha\rfloor-\lfloor m_iu-\alpha\rfloor\bigr),
+\end{aligned}
+\]
+and $\mu_s(t):=\min_{0\le\alpha<1}\Phi_s(\alpha,t)$ for $0\le t<1$. Since
+$\Phi_s(\alpha,u)$ only jumps where one of $Du,\,d_iu,\,m_iu+\frac12$ is
+congruent to $\alpha$ or $0$ modulo $1$, $\mu_s$ is a step function whose jumps
+lie at fractions with denominator at most $2m_s$; it is listed in
+Table~\ref{tab:mu} (Appendix~\ref{app:mu}). Write $\mu_s=\sum_i\Delta_i\mathbf
+1_{[b_i,1)}$ with all $\Delta_i>0$. Clearly $\Phi_s(\alpha+1,u)=\Phi_s(\alpha,u)$
+and $\Phi_s(\alpha,u+1)=\Phi_s(\alpha,u)+M$.
+
+\begin{lemma}\label{lem:gcd}
+Let $p$ be an odd prime.
+\begin{enumerate}
+\item[(a)] $v_p(g_n)-M\,v_p(n!)\ge-s\lfloor\log_p(2m_sn)\rfloor$.
+\item[(b)] If $p>\sqrt{2m_sn}+2$ and $|\{n/p\}-h/\ell|>4/p$ for all
+$h/\ell\in[0,1]$ with $\ell\le2m_s$, then
+$v_p(g_n)-M\,v_p(n!)\ge\mu_s(\{n/p\})$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+By Legendre's formula, $v_p(q_j)-M\,v_p(n!)=\sum_{k\ge1}\phi_k$ with
+$\phi_k:=\Phi^{(k)}-M\lfloor n/p^k\rfloor$, where $\Phi^{(k)}$ is
+$\Phi_s(j/p^k,n/p^k)$ with $d_iu$ replaced by $(d_in+1)/p^k$. Reducing
+$n/p^k$ and $j/p^k$ modulo $1$ (the integer parts cancel exactly as in the two
+periodicity relations above), and using $\lfloor2x\rfloor-\lfloor x\rfloor
+=\lfloor x+\frac12\rfloor$, we get, with $t=\{n/p^k\}$, $\alpha=\{j/p^k\}$ and
+$\varepsilon=p^{-k}$,
+\[
+\phi_k=\lfloor Dt\rfloor-\lfloor\alpha\rfloor-\lfloor Dt-\alpha\rfloor
++\sum_i\bigl(\lfloor d_it+\varepsilon\rfloor-\lfloor d_it+\varepsilon-\alpha\rfloor\bigr)
++\sum_i\lfloor m_it-\alpha+\tfrac12\rfloor .
+\]
+The first two groups are $\ge0$ and each term of the last is $\ge-1$, so
+$\phi_k\ge-s$; and $\phi_k=0$ once $p^k>2m_sn$, since then every argument in the
+definition of $\Phi^{(k)}$ lies in $[0,1)$. This proves (a).
+
+For (b) only $k=1$ occurs. With $\varepsilon=0$, $\phi_1$ would be
+$\Phi_s(\alpha,t)\ge\mu_s(t)$. As a function of $\alpha$, $\Phi_s(\cdot,t)$
+jumps up at $\{Dt\}$ and $\{d_it\}$ and down at $0$ and $\{m_it+\frac12\}$.
+Two of these points $At+c_1$, $Bt+c_2$ with $A\ne B$ are at distance
+$|A-B|\,|t-t_0|>2/p$ modulo $1$, where $t_0$ is a fraction with denominator
+$2|A-B|\le2m_s$; if $A=B$ and $c_1\ne c_2$ the distance is $\frac12$. The shift
+$\varepsilon=1/p$ only raises $\lfloor d_it+\varepsilon\rfloor$ and delays the
+upward jump of $-\lfloor d_it-\alpha\rfloor$ by $1/p$, into an interval that
+contains no other jump point (for $s=2$ the jump of $-\lfloor Dt-\alpha\rfloor$
+at the same point, $D=d_1$, is not delayed). On that interval $\phi_1$ is at
+least the value of $\Phi_s(\cdot,t)$ just before the jump, so
+$\phi_1\ge\mu_s(t)$ for every $j$.
+\end{proof}
+
+Let $c_s:=s\mathbf 1_{(0,d_1]}+(s-1)\mathbf 1_{(d_1,B_s]}$,
+$d^*:=\int_0^\infty c_s=sd_1+(s-1)(B_s-d_1)$ (so $d^*=10$, resp.\ $35$), and
+\begin{equation}\label{eq:Gs}
+E_s(n):=\frac1n\log\frac{g_n}{(n!)^M\mathcal D_n},\qquad
+G_s:=-M\log2+\sum_i\Delta_i\sum_{k\ge0}\Bigl(\frac1{k+b_i}-\frac1{k+1}\Bigr).
+\end{equation}
+
+\begin{proposition}\label{prop:arith}
+$\liminf_{n\to\infty}E_s(n)\ge G_s-d^*$.
+\end{proposition}
+
+\begin{proof}
+Write $nE_s(n)=\sum_pe_p\log p$ with
+$e_p:=v_p(g_n)-M\,v_p(n!)-v_p(\mathcal D_n)$. For $p=2$:
+$e_2=-M(n-\sigma(n))-v_2(\mathcal D_n)=-Mn+O(\log n)$. For
+$3\le p\le\sqrt{2m_sn}+2$: by Lemma~\ref{lem:gcd}(a), $e_p\ge-2s\log_p(2m_sn)$,
+a total of $O(\sqrt n\log n)$. For larger $p$, $v_p(\mathcal D_n)=c_s(p/n)$
+except for $p=d_1n+1$, so Lemma~\ref{lem:gcd}(b) gives $e_p\ge h_s(p/n)$, where
+\[
+h_s(x):=\mu_s(\{1/x\})-c_s(x),
+\]
+except for the primes excluded in Lemma~\ref{lem:gcd}(b), for which still
+$e_p\ge-2s$. An excluded prime satisfies $|\ell n-rp|\le4\ell$ for some
+$\ell\le2m_s$ and integer $r$, so it divides one of $O(1)$ integers
+$\ell n+r'$ with $|r'|\le4\ell$. For $n\ge5$ these integers are positive and
+of size $O(n)$; the total $\log p$ of their prime divisors is $O(\log n)$. Hence
+\[
+E_s(n)\ge-M\log2+\frac1n\sum_ph_s(p/n)\log p-O\Bigl(\frac{\log n}{\sqrt n}\Bigr).
+\]
+The function $h_s$ is bounded, vanishes for $x>B_s$ (as $\mu_s=0$ on
+$[0,1/B_s)$), and is a finite step function on $[\eta,\infty)$ for every
+$\eta>0$. By the prime number theorem $\sum_{an<p\le bn}\log p=(b-a)n+o(n)$,
+while $\sum_{p\le\eta n}\log p\le2\eta n$ for large $n$; hence
+$\frac1n\sum_ph_s(p/n)\log p\to\int_0^\infty h_s$. Finally, substituting
+$x=1/(k+t)$,
+\[
+\int_0^\infty\mu_s(\{1/x\})\,dx=\sum_{k\ge0}\int_0^1\frac{\mu_s(t)}{(k+t)^2}\,dt
+=\sum_i\Delta_i\sum_{k\ge0}\Bigl(\frac1{k+b_i}-\frac1{k+1}\Bigr),
+\]
+so $-M\log2+\int_0^\infty h_s=G_s-d^*$.
+\end{proof}
+
+\section{The analytic factor}\label{sec:anal}
+
+Let $\ell(x):=x\log|x|$, $\ell(0):=0$, and
+\begin{equation}\label{eq:Psi}
+\begin{aligned}
+ \Psi_s(w):={}&\ell(D)+\ell(w-D)-\ell(w)-sw\log2\\
+ &+\sum_i\bigl(\ell(d_i)-\ell(d_i-w)+\ell(m_i-w)+(m_i-w)\log2\bigr).
+\end{aligned}
+\end{equation}
+For $w>m_1$ with $w\notin\{m_1,\dots,m_s\}$, one has $\Psi_s'(w)=\log\bigl(\rho_s(w)/4^s\bigr)$ with
+$\rho_s(w):=\frac{w-D}{w}\prod_i\frac{w-d_i}{|w-m_i|}$. We use
+$\log N!=N\log N-N+O(\log(N+2))$, obtained by comparing $\sum_{j\le N}\log j$
+with $\int_1^N\log x\,dx$.
+
+\begin{lemma}\label{lem:size}
+Let $t\ge m_1n$, $h\ge1$ and $z_t:=t+\frac12$. All constants below depend only
+on $s$.
+\begin{enumerate}
+\item[(a)] $|R(t+h,t)|\le(n!)^M\,e^{n\Psi_s(t/n)}\,4^{-s(h-1)}\,(n+t+h)^{C}$.
+\item[(b)] If $t<m_2n$, then $z_t$ is a simple pole of every $G_k$, $k>t$;
+moreover $|R(t+1,t)|=(n!)^Me^{n\Psi_s(t/n)+O(\log(n+t))}$,
+\begin{equation}\label{eq:Hs}
+\begin{gathered}
+ \sum_{h\ge1}R(t+h,t)=H_sR(t+1,t),\\
+ H_s:=\sum_{h\ge1}4^{-s(h-1)}\prod_{j=1}^{h-1}\Bigl(1+\frac1{2j}\Bigr)^s
+ \frac{W(h-\frac12)}{W(\frac12)}>0,
+\end{gathered}
+\end{equation}
+and $\sgn R(t+1,t)=(-1)^t$ if $s=2$, $=(-1)^{n+1}$ if $s=3$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Let $\nu:=\#\{i:m_in\le t\}$, the order of the pole $z_t$ (the numerator of
+$G_k$ does not vanish at half-integers, since $W>0$ on $(0,\infty)$), and
+$U_k(\delta):=\delta^\nu G_k(z_t+\delta)$. From \eqref{eq:G},
+$G_{k+1}/G_k=2^{-s}\frac{W(k+1-z)}{W(k-z)}\prod_i\frac{k+1-z}{2k+1-2z}$; at
+$z=z_t$ and $k=t+j$ this equals
+$4^{-s}(1+\frac1{2j})^s\frac{W(j+1/2)}{W(j-1/2)}$, hence
+\begin{equation}\label{eq:tele}
+U_{t+h}(0)=U_{t+1}(0)\,4^{-s(h-1)}\prod_{j=1}^{h-1}\Bigl(1+\frac1{2j}\Bigr)^s
+\frac{W(h-\frac12)}{W(\frac12)} .
+\end{equation}
+
+\emph{Size of $U_{t+1}(0)$.} Evaluating the factors of \eqref{eq:G} at
+$k=t+1$, $z=z_t$ gives
+$|A_{i,t+1}(z_t)|=\frac12\prod_{v=1}^{t-d_in-1}(v-\frac12)$,
+$|H_{i,t+1}|=2^{m_in-t-1}(m_in-t-1)!$ if $m_in>t$, the regular part of
+$H_{i,t+1}$ at $z_t$ has modulus $2^{m_in-t-1}/(t-m_in)!$ if $m_in\le t$, and
+$\prod_{j=0}^{Dn}|z_t-j|=\prod_{v=t-Dn}^{t}(v+\frac12)$. Since
+$\prod_{v=1}^N(v-\frac12)=N!\binomc N4^{-N}$ lies between $N!/(2N+1)$ and $N!$,
+every factor is a factorial up to a factor $(n+t)^{O(1)}$.
+Writing $w=t/n$, the signed factorial arguments, up to $O(1)$ shifts,
+are $Dn$, $(w-D)n$, $-wn$ and, for each $i$, $d_i n$, $(w-d_i)n$,
+$(m_i-w)n$. Their signed sum is $Mn$. After division by $(n!)^M$, the
+$n\log n$ and $n$ terms cancel, leaving $n$ times the $\ell$-terms in
+\eqref{eq:Psi}. The powers of $2$ contribute
+$n(\sum_i(m_i-w)-sw)\log 2+O(1)$. Thus
+\begin{equation}\label{eq:size}
+(Dn)!\,|U_{t+1}(0)|=(n!)^M\exp\bigl(n\Psi_s(t/n)+O(\log(n+t+2))\bigr).
+\end{equation}
+
+\emph{(a)} By Cauchy's estimate on the circle $|z-z_t|=\frac14$,
+\[
+|\Res_{z_t}G_k|\le\tfrac14\max_{|z-z_t|=1/4}|G_k(z)|=4^{\nu-1}\max_{|\delta|=1/4}|U_k(\delta)|.
+\]
+Up to a constant, $U_k(\delta)$ is $W(k-z_t-\delta)$ times a product of factors
+$(a-\delta)^{\pm1}$, where $a$ runs, in each of $2s+1$ families, through
+distinct elements of $\frac12\Z\setminus\{0\}$ of size $O(n+k)$; since
+$|a-\delta|/|a|\in[1-\frac1{4|a|},1+\frac1{4|a|}]$, we get
+$|U_k(\delta)|\le(n+k)^{C}|U_k(0)|$ for $|\delta|=\frac14$. Together with
+\eqref{eq:tele}, \eqref{eq:size} and
+$\prod_{j<h}(1+\frac1{2j})\le eh$ this gives (a).
+
+\emph{(b)} For $t<m_2n$ we have $\nu=1$, so $R(k,t)=-(Dn)!\,U_k(0)$ and
+\eqref{eq:Hs} follows from \eqref{eq:tele}; the size is \eqref{eq:size}. In
+$U_{t+1}(0)$ the negative factors are the $t-d_in-1$ factors $u-z_t$, $u\le t$,
+of each $A_{i,t+1}$, and the $t-m_1n+1$ factors $2u+1-2z$, $m_1n\le u\le t$,
+of $H_{1,t+1}$ (the vanishing one contributes $-2$). With the minus sign in
+\eqref{eq:ck}, $\sgn R(t+1,t)=(-1)^{(s+1)t-(\sum_id_i+m_1)n-s}$, which is the
+stated sign.
+\end{proof}
+
+\begin{proposition}\label{prop:upper}
+Let $A_s:=\sup_{w\ge m_1}\Psi_s(w)$ and $B_s^*:=\sup_{w\ge m_2}\Psi_s(w)$. Then
+\[
+\begin{gathered}
+ \frac{|g_nL_n(4^{-s})|}{(n!)^M}\le e^{nA_s+O(\log n)},\\
+ \frac{1}{(n!)^M}\Bigl|\sum_{t\ge m_2n}\sum_{h\ge1}R(t+h,t)\Bigr|
+ \le e^{nB_s^*+O(\log n)}.
+\end{gathered}
+\]
+\end{proposition}
+
+\begin{proof}
+For $w\ge m_s+1$ each factor $\frac{w-d_i}{w-m_i}$ decreases and
+$\frac{w-D}w<1$, so $\Psi_s'(w)\le\log\bigl(\prod_i\frac{m_s+1-d_i}{m_s+1-m_i}\cdot
+4^{-s}\bigr)=\log\frac{6}{16}$, resp.\ $\log\frac{35}{64}$, is bounded by a
+negative constant. By Lemma~\ref{lem:size}(a) the double sum
+$\sum_{t\ge T}\sum_{h\ge1}|R(t+h,t)|$ therefore converges and is at most
+$(n!)^M\exp(n\sup_{w\ge T/n}\Psi_s(w)+O(\log n))$. With $T=m_1n$ this justifies
+$g_nL_n(4^{-s})=\sum_{k>m_1n}\sum_tR(k,t)=\sum_{t\ge m_1n}\sum_{h\ge1}R(t+h,t)$
+(by \eqref{eq:L} and Lemma~\ref{lem:res}) and gives the first bound; $T=m_2n$
+gives the second.
+\end{proof}
+
+\begin{proposition}\label{prop:nonzero}
+$L_n(4^{-s})\ne0$ for all sufficiently large $n$, with $n$ odd if $s=2$.
+\end{proposition}
+
+\begin{proof}
+By Proposition~\ref{prop:upper} and \eqref{eq:Hs},
+\[
+g_nL_n(4^{-s})=H_s\sum_{m_1n\le t<m_2n}R(t+1,t)+O\bigl((n!)^Me^{nB_s^*+O(\log n)}\bigr).
+\]
+
+\emph{$s=3$.} All terms of the first sum have the same sign, so its modulus is
+at least $|R(13n+1,13n)|=(n!)^Me^{n\Psi_3(13)+O(\log n)}$, and
+$B_3^*<\Psi_3(13)$ (Table~\ref{tab:num}).
+
+\emph{$s=2$, $n\ge3$ odd.} Put $t_0:=5n$, $a:=n-\frac12$ and $R_m:=|R(t_0+m+1,t_0+m)|$
+for $0\le m<n$, so that the first sum is $(-1)^{t_0}\sum_{m<n}(-1)^mR_m$. Let
+$\langle\cdot\rangle$ be the expectation for independent $Z,V$ with densities
+proportional to $z^{n-1/2}(1-z)^{4n}$ and $v^{2n-3/2}(1-v)^{n-1}$ on $(0,1)$,
+and $T:=ZV/(16(1-V))$. Then
+\begin{equation}\label{eq:beta}
+\frac{R_m}{R_0}=\frac{(a)_m}{m!}\langle T^m\rangle\qquad(0\le m<n),
+\end{equation}
+where $(a)_m=a(a+1)\cdots(a+m-1)$: both sides equal $1$ at $m=0$, and both have
+the consecutive ratio
+$\frac{(n+m-\frac12)(n+m+\frac12)(2n+m-\frac12)}{16(m+1)(5n+m+\frac32)(n-m-1)}$
+--- on the left by cancelling the factors of $U_{t+1}(0)$ listed in the proof of
+Lemma~\ref{lem:size}, on the right by $B(p+1,q)/B(p,q)=p/(p+q)$ and
+$B(p+1,q-1)/B(p,q)=p/(q-1)$ for the Beta integral. Since $n$ is odd, Taylor's
+formula with Lagrange remainder gives
+$\sum_{m=0}^{n-1}\frac{(a)_m}{m!}(-x)^m\ge(1+x)^{-a}$ for $x\ge0$. Taking
+expectations and using Jensen's inequality for the convex function
+$(1+x)^{-a}$,
+\begin{gather*}
+\sum_{m<n}(-1)^m\frac{R_m}{R_0}\ge\bigl\langle(1+T)^{-a}\bigr\rangle
+\ge(1+\langle T\rangle)^{-a}\ge e^{-a\langle T\rangle},\\
+a\langle T\rangle=\frac{(n-\frac12)(n+\frac12)(2n-\frac12)}{16(5n+\frac32)(n-1)}
+=\frac n{40}+O(1).
+\end{gather*}
+So the first sum has modulus at least
+$(n!)^Me^{n(\Psi_2(5)-1/40)+O(\log n)}$, and $B_2^*<\Psi_2(5)-\frac1{40}$
+(Table~\ref{tab:num}).
+\end{proof}
+
+\section{Numerical constants}\label{sec:num}
+
+\begin{table}[H]
+\centering
+\caption{Proved bounds for the constants.}
+\label{tab:num}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcc}
+\toprule
+& $s=2$ & $s=3$\\
+\midrule
+$G_s\ge$ & $12.4946$ & $87.5052$\\
+$A_s=\sup_{w\ge m_1}\Psi_s\le$ & $1.5131$ & $52.3274$\\
+$B^*_s=\sup_{w\ge m_2}\Psi_s\le$ & $0.8197$ & $51.5358$\\
+$\Psi_s(m_1)\ge$ & $1.4869$ & $52.3125$\\
+\midrule
+$G_s-d^*-A_s\ge$ & $0.981$ & $0.177$\\
+$\Psi_2(5)-\frac1{40}-B^*_2$, resp.\ $\Psi_3(13)-B^*_3\ \ge$ & $0.642$ & $0.776$\\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+The bounds in Table~\ref{tab:num} and the entries in
+Table~\ref{tab:mu} are finite computations used in the proof. Part~A of
+\texttt{verify\_constants.py} (Appendix~\ref{app:code}) uses exact rational
+arithmetic and interval enclosures for logarithms. Claude ran the script with
+Python 3.10.12 and \texttt{mpmath}~1.3.0 (\texttt{iv.dps = 40}); all
+checks passed.
+The source file has SHA-256
+\begin{center}
+{\footnotesize\ttfamily
+b8d6e0df6029623cf9fbd8e9a760b43b1\\
+4e80e6d3b08de5d2c59527f84a1db0f}.
+\end{center}
+\begin{enumerate}
+\item $\mu_s$ (Table~\ref{tab:mu}) is computed exactly at the midpoints of the
+fractions with denominator $\le2m_s$; all jumps $\Delta_i$ are positive.
+\item $G_s$: since $x\mapsto\frac1{x+b}-\frac1{x+1}$ is positive and decreasing,
+$\sum_{k\ge10}\bigl(\frac1{k+b}-\frac1{k+1}\bigr)\ge\log\frac{11}{10+b}$; we sum
+the first ten terms exactly.
+\item $\Psi_s$: on $[m_s+1,\infty)$, $\Psi_s$ decreases (proof of
+Proposition~\ref{prop:upper}). On each interval between consecutive $m_i$ the
+sign of $\Psi_s'=\log(\rho_s/4^s)$ is decided from exact bounds for the
+rational function $\rho_s$, whose factors are monotone; where it is undecided the
+interval is bisected, down to length $10^{-4}$, where
+$\Psi_s(w)\le\Psi_s(x)+(w-x)\sup\Psi_s'$ is used.
+Numerically, the supremum is attained near $w\approx5.0273$ ($s=2$)
+and $w\approx13.0152$ ($s=3$); this is not used in the proof.
+\end{enumerate}
+
+\section{Proof of Theorem~\ref{thm:main}}\label{sec:proof}
+
+Put $q_n:=\mathcal D_nQ_n(4^{-s})$ and $p_n:=\mathcal D_nP_n(4^{-s})$; these are
+integers by Lemma~\ref{lem:den}, and
+\[
+q_n\xi_s-p_n=\mathcal D_nL_n(4^{-s})=e^{-nE_s(n)}\,\frac{g_nL_n(4^{-s})}{(n!)^M}.
+\]
+By Propositions~\ref{prop:arith} and~\ref{prop:upper},
+$|q_n\xi_s-p_n|\le\exp\bigl(-n(G_s-d^*-A_s)+o(n)\bigr)\to0$, because
+$G_s-d^*-A_s>0$ (Table~\ref{tab:num}), and by Proposition~\ref{prop:nonzero}
+$q_n\xi_s-p_n\ne0$ for all large (odd) $n$. If $\xi_s=a/b$ with $a,b\in\Z$,
+$b\ge1$, then $b(q_n\xi_s-p_n)$ would be nonzero integers tending to $0$. Hence
+$\xi_s$, and by \eqref{eq:red} $S_s$, is irrational. \qed
+
+\begin{remark}\label{rem:nopnt}
+The prime number theorem enters only in Proposition~\ref{prop:arith}. It can be
+avoided: the estimates $\sum_{p\le x}\log p=O(x)$ (Chebyshev) and
+$\sum_{p\le x}\frac{\log p}p=\log x+O(1)$ (Mertens) give, for every $h$ as in
+the proof of Proposition~\ref{prop:arith}, the logarithmic average
+\[
+\lim_{X\to\infty}\frac2{\log X}\sum_{\substack{n\le X\\ n\text{ odd}}}\frac1{n^2}\sum_ph(p/n)\log p
+=\int_0^\infty h .
+\]
+Averaging the lower bound for $E_s(n)$ obtained in that
+proof then shows that $E_s(n)>A_s+\varepsilon$ for some $\varepsilon>0$ and
+infinitely many odd $n$, which is all that \S\ref{sec:proof} needs.
+A complete proof is given in Appendix~\ref{app:nopnt}.
+\end{remark}
+
+\clearpage
+\section*{Formalization}
+\begingroup\raggedright
+The formalization uses Lean v4.36.0 (commit {\footnotesize\texttt{611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9}}) and Mathlib commit
+{\footnotesize\texttt{fc4f59e577feb1a4956671bc04ac18aaaf8cd842}}.
+The versions are pinned in \texttt{lean-toolchain} and
+\texttt{lake-manifest.json}.
+
+\subsection*{Public statements}
+The four statements in \texttt{CatalanIrrationalityLean/Main.lean} are
+reproduced below, with their proof bodies omitted.
+
+\begin{lstlisting}[style=verificationcode,
+  literate={ℕ}{{\ensuremath{\mathbb N}}}1
+           {ℝ}{{\ensuremath{\mathbb R}}}1
+           {⁻¹}{{\ensuremath{{}^{-1}}}}2
+           {∑}{{\ensuremath{\sum}}}1]
+theorem summable_inv_catalan_sq :
+    Summable (fun m : ℕ => ((catalan m : ℝ)⁻¹) ^ 2)
+
+theorem irrational_sum_inv_catalan_sq :
+    Irrational (∑' m : ℕ, ((catalan m : ℝ)⁻¹) ^ 2)
+
+theorem summable_inv_catalan_cube :
+    Summable (fun m : ℕ => ((catalan m : ℝ)⁻¹) ^ 3)
+
+theorem irrational_sum_inv_catalan_cube :
+    Irrational (∑' m : ℕ, ((catalan m : ℝ)⁻¹) ^ 3)
+\end{lstlisting}
+
+Here \texttt{catalan} is Mathlib's Catalan number function, and
+\texttt{catalan\_eq\_centralBinom\_div} identifies it with the closed form
+$C_m=\binom{2m}{m}/(m+1)$. The division in that identity is exact.
+The two \texttt{Summable} statements establish convergence of the series
+over $m\in\mathbb N$, including $m=0$. The notation
+\(\sum'\) denotes the infinite sum in Lean. The two
+\texttt{Irrational} statements therefore express exactly the two assertions
+of Theorem~\ref{thm:main}. In the implementation the summability proofs
+come from B2, and the irrationality proofs specialize the second
+conclusion of T3 to the two cases.
+
+\subsection*{Correspondence with the paper}
+The following tables give the blueprint IDs, Lean declarations, and
+the corresponding claims or steps in the paper. All listed files are
+under \texttt{CatalanIrrationalityLean/}; the declarations in the tables
+are in the namespace \texttt{CatalanIrrationality}.
+
+\par\smallskip\noindent\begin{minipage}{\linewidth}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\texttt{Approximants.lean}\par\smallskip
+\begin{tabular}{@{}p{.12\linewidth}p{.48\linewidth}p{.334\linewidth}@{}}
+\toprule
+ID & Lean declaration & Paper \\
+\midrule
+B1 & \texttt{\detokenize{B1_param_identities}} & Table~\ref{tab:const}; Sect.~\ref{sec:approx} \\
+B2 & \texttt{\detokenize{B2_summable_and_reduction}} & Sect.~1.1; \eqref{eq:red} \\
+B3 & \texttt{\detokenize{B3_gcd_and_series}} & Sect.~\ref{sec:approx}, gcd and series \\
+B4 & \texttt{\detokenize{B4_pade_vanishing}} & Lemma~\ref{lem:res}, vanishing \\
+B4a & \texttt{\detokenize{B4a_alternating_binom_sum}} & Lemma~\ref{lem:res}, alternating sum \\
+B4b & \texttt{\detokenize{B4b_diffPoly_degree_lt}} & Lemma~\ref{lem:res}, degree bound \\
+B4c & \texttt{\detokenize{B4c_fwdDiff_alternating_sum_eq_zero}} & Lemma~\ref{lem:res}, finite differences \\
+B5 & \texttt{\detokenize{B5_algebraic_residue_sum}} & Lemma~\ref{lem:res}; \eqref{eq:G}--\eqref{eq:ck} \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\smallskip
+
+\par\smallskip\noindent\begin{minipage}{\linewidth}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\texttt{Denominator.lean}\par\smallskip
+\begin{tabular}{@{}p{.12\linewidth}p{.48\linewidth}p{.334\linewidth}@{}}
+\toprule
+ID & Lean declaration & Paper \\
+\midrule
+D1 & \texttt{\detokenize{D1_two_adic_bounds}} & Lemma~\ref{lem:den}, prime $2$ \\
+D2 & \texttt{\detokenize{D2_odd_prime_centralBinom_val}} & Lemma~\ref{lem:den}, odd prime bounds \\
+D3 & \texttt{\detokenize{D3_large_prime_cancellation}} & Lemma~\ref{lem:den}, large prime cancellation \\
+D4 & \texttt{\detokenize{D4_denominators_integral}} & Lemma~\ref{lem:den}, integrality \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\smallskip
+
+\par\smallskip\noindent\begin{minipage}{\linewidth}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\texttt{Arithmetic.lean}\par\smallskip
+\begin{tabular}{@{}p{.12\linewidth}p{.48\linewidth}p{.334\linewidth}@{}}
+\toprule
+ID & Lean declaration & Paper \\
+\midrule
+V1 & \texttt{\detokenize{V1_Phi_periodicity_and_legendre}} & Lemma~\ref{lem:gcd}, Legendre formula \\
+V2 & \texttt{\detokenize{V2_gcd_valuation_all_primes}} & Lemma~\ref{lem:gcd}(a) \\
+V3 & \texttt{\detokenize{V3_gcd_valuation_large_primes}} & Lemma~\ref{lem:gcd}(b) \\
+V4 & \texttt{\detokenize{V4_mu_table_sound}} & Table~\ref{tab:mu}; Sect.~\ref{sec:num} \\
+V5 & \texttt{\detokenize{V5_excluded_primes_log_sum}} & Prop.~\ref{prop:arith}, excluded primes \\
+V6 & \texttt{\detokenize{V6_E_arith_lower_by_prime_sum}} & Prop.~\ref{prop:arith}, prime-sum bound \\
+V7 & \texttt{\detokenize{V7_h_step_properties_and_integral}} & Prop.~\ref{prop:arith}, step function and integral \\
+V8-AVG & \texttt{\detokenize{V8_AVG_infinitely_many_good_odd}} & Rem.~\ref{rem:nopnt}; App.~\ref{app:nopnt}.4 \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\smallskip
+
+\par\smallskip\noindent\begin{minipage}{\linewidth}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\texttt{Mertens.lean}\par\smallskip
+\begin{tabular}{@{}p{.12\linewidth}p{.48\linewidth}p{.334\linewidth}@{}}
+\toprule
+ID & Lean declaration & Paper \\
+\midrule
+M1 & \texttt{\detokenize{M1_chebyshev_theta_upper}} & App.~\ref{app:nopnt}.1, Chebyshev \\
+M2 & \texttt{\detokenize{M2_mertens_first}} & App.~\ref{app:nopnt}.2, Mertens \\
+M3 & \texttt{\detokenize{M3_odd_logarithmic_average}} & App.~\ref{app:nopnt}.3, odd logarithmic average \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\smallskip
+
+\par\smallskip\noindent\begin{minipage}{\linewidth}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\texttt{Arithmetic.lean}\par\smallskip
+\begin{tabular}{@{}p{.12\linewidth}p{.48\linewidth}p{.334\linewidth}@{}}
+\toprule
+ID & Lean declaration & Paper \\
+\midrule
+M4 & \texttt{\detokenize{M4_odd_E_arith_log_average_liminf}} & App.~\ref{app:nopnt}.4, averaged arithmetic bound \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\smallskip
+
+\par\smallskip\noindent\begin{minipage}{\linewidth}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\texttt{Analytic.lean}\par\smallskip
+\begin{tabular}{@{}p{.12\linewidth}p{.48\linewidth}p{.334\linewidth}@{}}
+\toprule
+ID & Lean declaration & Paper \\
+\midrule
+A1 & \texttt{\detokenize{A1_half_factorial_and_stirling}} & Lemma~\ref{lem:size}, factorial estimates \\
+A2 & \texttt{\detokenize{A2_U_telescoping}} & Lemma~\ref{lem:size}; \eqref{eq:tele} \\
+A3 & \texttt{\detokenize{A3_U_base_size}} & Lemma~\ref{lem:size}; \eqref{eq:size} \\
+A4 & \texttt{\detokenize{A4_residue_upper_bound}} & Lemma~\ref{lem:size}(a), local bounds \\
+A5 & \texttt{\detokenize{A5_simple_pole_sum_and_sign}} & Lemma~\ref{lem:size}(b); \eqref{eq:Hs} \\
+A6 & \texttt{\detokenize{A6_double_sum_upper_and_exchange}} & Prop.~\ref{prop:upper}, upper bound and exchange \\
+A7 & \texttt{\detokenize{A7_leading_band_s3}} & Prop.~\ref{prop:nonzero}, leading band for $s=3$ \\
+A8 & \texttt{\detokenize{A8_beta_moment_identity_s2}} & Prop.~\ref{prop:nonzero}; \eqref{eq:beta} \\
+A9 & \texttt{\detokenize{A9_leading_band_s2_odd}} & Prop.~\ref{prop:nonzero}, odd $n$, $s=2$ \\
+A10 & \texttt{\detokenize{A10_nonzero_and_analytic_upper}} & Props.~\ref{prop:upper}--\ref{prop:nonzero} \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\smallskip
+
+\par\smallskip\noindent\begin{minipage}{\linewidth}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\texttt{Numerical.lean}\par\smallskip
+\begin{tabular}{@{}p{.12\linewidth}p{.48\linewidth}p{.334\linewidth}@{}}
+\toprule
+ID & Lean declaration & Paper \\
+\midrule
+N1 & \texttt{\detokenize{N1_log_rat_enclosure_sound}} & Sect.~\ref{sec:num}, log enclosures \\
+N2 & \texttt{\detokenize{N2_G_lower_bound}} & Sect.~\ref{sec:num}, bounds for $G_s$ \\
+N3 & \texttt{\detokenize{N3_Psi_deriv_and_tail_decrease}} & Sect.~\ref{sec:anal}; Prop.~\ref{prop:upper} \\
+N4 & \texttt{\detokenize{N4_Psi_sup_and_endpoint_bounds}} & Sect.~\ref{sec:num}, bounds for $\Psi_s$ \\
+N5 & \texttt{\detokenize{N5_key_inequalities}} & Table~\ref{tab:num}, strict inequalities \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\smallskip
+
+\par\smallskip\noindent\begin{minipage}{\linewidth}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\texttt{Theorem.lean}\par\smallskip
+\begin{tabular}{@{}p{.12\linewidth}p{.48\linewidth}p{.334\linewidth}@{}}
+\toprule
+ID & Lean declaration & Paper \\
+\midrule
+T1 & \texttt{\detokenize{T1_integer_linear_form_factorization}} & Sect.~\ref{sec:proof}, linear form \\
+T2 & \texttt{\detokenize{T2_unbounded_odd_exponential_decay}} & Rem.~\ref{rem:nopnt}, small forms \\
+T3 & \texttt{\detokenize{T3_irrational_xi_and_S}} & Th.\ \ref{thm:main}; Sect.~\ref{sec:proof} \\
+\bottomrule
+\end{tabular}
+\end{minipage}\par\smallskip
+
+The V8-PNT branch in the blueprint corresponds to the prime number
+theorem argument of Proposition~\ref{prop:arith}. The formalization
+uses V8-AVG from Appendix~\ref{app:nopnt}.
+
+
+\subsection*{Proof route}
+The arithmetic argument follows Appendix~\ref{app:nopnt}, using
+Chebyshev's bound, Mertens' estimate, and a logarithmic average along
+odd indices. B4 uses finite differences of a rational polynomial to
+prove the vanishing in Lemma~\ref{lem:res}. B5 obtains the coefficient
+identity by algebraic partial fractions and local coefficients at the
+poles. A4 bounds the required local coefficients through degree two
+using the algebraic logarithmic derivatives. This proof uses neither
+the prime number theorem nor complex analysis. The finite bounds in
+Section~\ref{sec:num} are checked in Lean with rational certificates
+and proofs of the soundness of the checkers.
+
+\subsection*{Verification and reproduction}
+The acceptance rebuild and the independent kernel check were performed
+on the same machine. The independent acceptance build used the pinned macOS AArch64
+toolchain, a fresh project directory, and the pinned dependency
+cache. The strict audit reported zero occurrences of \texttt{sorry}
+and zero errors. The four examples in a separately written
+\texttt{Audit.lean} type-checked. The \texttt{\#print axioms} output
+for the four public theorems and T1--T3 listed exactly
+\texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}.
+
+To reproduce the build, unpack the Lean source archive, enter the
+directory containing \texttt{lakefile.toml}, and use Elan with the
+included \texttt{lean-toolchain}. The commands below give the
+acceptance commands with workspace paths replaced by paths relative
+to that directory. The first two commands were run in the fresh
+project; the strict script generates its own \texttt{Audit.lean}.
+The independent example file was then copied into place.
+For reproduction in the public tree, follow the archive's README,
+which directs audit output to \texttt{reports/local} and runs
+\texttt{audit/Audit.lean} directly without copying it over the
+generated \texttt{Audit.lean}.
+
+\noindent\begin{minipage}{\linewidth}\small
+\begin{verbatim}
+lake build
+python3 scripts/audit.py --strict \
+  --output-dir reports/independent
+cp audit/Audit.lean Audit.lean
+lake env lean -o IndependentAudit.olean Audit.lean
+lake env lean audit/CompareTypes.lean
+lake env lean audit/ProjectAxioms.lean
+\end{verbatim}
+\end{minipage}\par
+
+The \texttt{CompareTypes.lean} queries were also run on the M0
+baseline. The audit inputs are to be placed in \texttt{audit/}
+under the project root. The independent kernel check used the
+\texttt{leanexport} (exporter identifier \texttt{lean4export},
+output format NDJSON 3.1.0) and \texttt{nanoda\_bin} 0.4.17 supplied
+with the Lean v4.36.0 macOS AArch64 toolchain. In Bash, use the saved list of declaration
+names and the supplied checker configuration. Put the pinned
+toolchain's binary directory on the shell's search path before
+running these commands.
+
+\noindent\begin{minipage}{\linewidth}\small
+\begin{verbatim}
+export_names=()
+while IFS= read -r name; do
+  export_names+=("$name")
+done < audit/export-roots.txt
+lake env leanexport CatalanIrrationalityLean -- \
+  "${export_names[@]}" > m4.export.ndjson
+nanoda_bin audit/nanoda-config.json
+\end{verbatim}
+\end{minipage}\par
+
+The configuration permits only the three axioms listed above and
+rejects any other axiom declaration. Nanoda checked 48,472
+declarations with no errors. The export contained 6,742,164 lines
+and occupied 360,648,559 bytes. It included the transitive proof
+dependencies of the exported
+project declarations. These included the Mathlib declarations and
+proof terms in that dependency closure, which Nanoda checked again
+from the export. Mathlib as a whole was not rebuilt or rechecked.
+
+\par\smallskip\noindent
+\begin{minipage}{\linewidth}
+\small
+SHA-256 digests of the files used in the independent kernel check\par
+\smallskip
+\texttt{m4.export.ndjson}\par
+\texttt{3ad184900d7efbef85d740654bb25c07de9445fa813b62b0e20ecc1d7131e959}\par\smallskip
+\texttt{leanexport}\par
+\texttt{f636fac376b5e32381aa32aa90e4a51e4092176b2a9ad28bc7d7c74d61237897}\par\smallskip
+\texttt{nanoda\_bin} 0.4.17\par
+\texttt{85daddc584afe0d8fa28e18d4c566219bc3c8ddd8b0d43b90285a8f5b35faf2c}
+\end{minipage}\par
+
+\subsection*{Data and code availability}
+The Lean source, numerical certificates, and audit materials are
+associated with the
+\href{https://github.com/tyenopa/catalan-squared-cubed-reciprocal-irrationality}{project repository}.
+Release v1.0 includes version~4 of this paper.
+The code is licensed under Apache-2.0. The paper is licensed under
+CC BY 4.0. The SHA-256 digest of the release archive
+\texttt{CatalanIrrationalityLean\_v1.0.zip} is\par
+{\small\texttt{718371429a97519c2c041e58066baed98f818edbdd9dbca96ec30c65752b7386}}\par
+\par\endgroup
+\clearpage
+
+\section*{Statement on the use of AI}
+AI systems conducted the research and prepared the manuscript. The human
+participant provided overall supervision and instructions only. The main
+research was carried out by Gemini 4 Neon (Google), which developed the
+original proofs for both sums on its own, building on the earlier
+AI-assisted work on the reciprocal central binomial square
+sum~\cite{CentralBinomial}. Claude Opus 5.5 (Anthropic) reviewed the proof,
+investigated the literature, prepared the shortened revision on which this
+manuscript is based (the use of the prime number theorem, the Cauchy estimate
+for the residues, and the monotonicity-based verification of the
+constants), and wrote the verification script. GPT-6 (OpenAI) checked the
+applicability of the criteria of David, Hirata-Kohno and Kawashima, prepared
+the manuscript in its present format, and compiled it.
+
+In the review of v1, Gemini reviewed the manuscript independently, GPT
+checked it while preparing it, and Claude compared the two reports and the
+changes. None reported a mathematical error.
+
+GPT wrote Appendix~\ref{app:nopnt}. Claude and Gemini reviewed it.
+
+For the Lean formalization, Gemini froze the M0 statements, implemented
+M1, M2, and M3-V, integrated the modules, and proved T1--T3 and the
+public theorems. GPT wrote the Lean blueprint, implemented A1--A10,
+and carried out the independent acceptance checks for M1, M2, M3-V,
+and the final public candidate. Claude checked the statements,
+coordinated the formalization, and reconciled the audit records.
+Claude did not run Lean itself and based its final acceptance on
+the records produced by the other agents.
+
+No human expert has reviewed the mathematics or the formalization.
+
+\section*{Finite numerical checks (not used in the proof)}
+For $s=2$ the linear forms $q_n\xi_2-p_n$ are already small for moderate $n$.
+For instance, $|q_n\xi_2-p_n|<e^{-0.89n}$ at $n=41$.
+For $s=3$ the margin $0.18$ is small compared with the $O(\log n/n)$
+corrections, and the linear forms for $n\le29$ are still large.
+Part~B of the script in Appendix~\ref{app:code} gives separate small-$n$
+consistency checks of the construction.
+
+\appendix
+\section{The step functions \texorpdfstring{$\mu_s$}{mu\_s}}\label{app:mu}
+
+\begin{table}[H]
+\centering
+\caption{The step functions $\mu_s$: each entry $b\colon v$ means that
+$\mu_s(t)=v$ from $t=b$ up to the next listed point (the last one up to $t=1$).}
+\label{tab:mu}
+\small
+\renewcommand{\arraystretch}{1.25}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllllll}
+\toprule
+\multicolumn{8}{l}{$s=2$}\\
+$0\colon0$ & $\frac16\colon1$ & $\frac14\colon3$ & $\frac13\colon4$ &
+$\frac12\colon6$ & $\frac23\colon7$ & $\frac34\colon9$ & \\
+\midrule
+\multicolumn{8}{l}{$s=3$}\\
+$0\colon0$ & $\frac1{12}\colon2$ & $\frac1{11}\colon3$ & $\frac1{10}\colon4$ &
+$\frac19\colon5$ & $\frac18\colon6$ & $\frac16\colon7$ & $\frac2{11}\colon8$\\
+$\frac15\colon9$ & $\frac14\colon11$ & $\frac3{11}\colon12$ & $\frac3{10}\colon13$ &
+$\frac13\colon14$ & $\frac4{11}\colon15$ & $\frac38\colon16$ & $\frac25\colon17$\\
+$\frac49\colon18$ & $\frac5{11}\colon19$ & $\frac12\colon22$ & $\frac6{11}\colon23$ &
+$\frac7{12}\colon25$ & $\frac58\colon26$ & $\frac7{11}\colon27$ & $\frac23\colon28$\\
+$\frac7{10}\colon30$ & $\frac34\colon32$ & $\frac79\colon33$ & $\frac9{11}\colon34$ &
+$\frac56\colon36$ & $\frac89\colon37$ & $\frac9{10}\colon38$ & $\frac{10}{11}\colon39$\\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{Verification code}\label{app:code}
+The following listing reproduces the supplied \texttt{verify\_constants.py}
+verbatim. Run it under Python~3 with \texttt{mpmath} installed.
+\begin{lstlisting}[style=verificationcode,language=Python,breaklines=true]
+#!/usr/bin/env python3
+"""
+Verification script for
+  "An elementary proof of the irrationality of the squared and cubed
+   reciprocal Catalan sums".
+
+Part A (rigorous): the numerical inequalities of Section 5 (Numerical constants).
+  * the step functions mu_s (Table A.1) by an exact finite check;
+  * lower bounds for G_s (10 terms plus an integral tail);
+  * upper bounds for A_s = sup_{w>=m_1} Psi_s(w) and B_s = sup_{w>=m_2} Psi_s(w),
+    and lower bounds for Psi_s(m_1), by a branch-and-bound on the sign of
+    Psi_s'(w) = log(rho_s(w)/4^s), where rho_s is an explicit rational function;
+  * the key inequalities  G_s - d* > A_s,  B_2 < Psi_2(5) - 1/40,  B_3 < Psi_3(13).
+  All comparisons of rational quantities are exact (fractions.Fraction);
+  logarithms are enclosed with mpmath's interval arithmetic (mpmath.iv).
+
+Part B (sanity checks, exact arithmetic, small n): the Pade gap, integrality of
+  D_n Q_n(4^-s) and D_n P_n(4^-s), the residue formula for g_n c_k (Lemma 2),
+  and the Beta-moment identity for R_m/R_0 in the case s = 2 (Proposition 8).
+
+Requires: Python 3.8+, mpmath.  Run:  python3 verify_constants.py
+"""
+from fractions import Fraction as Fr
+from math import comb, factorial, gcd, floor, isqrt
+from functools import reduce
+from mpmath import iv
+
+iv.dps = 40
+
+PAR = {2: dict(d=[4, 3], D=4, m=[5, 6], B=6, dstar=10),
+       3: dict(d=[11, 10, 9], D=12, m=[13, 14, 15], B=12, dstar=35)}
+
+
+def W(s, x):
+    return 1 + 4 * x if s == 2 else 1 + 2 * x + 4 * x * x
+
+
+# ---------------------------------------------------------------- Part A
+def Phi(s, a, t):
+    P = PAR[s]
+    v = floor(P['D'] * t) - floor(a) - floor(P['D'] * t - a)
+    for d in P['d']:
+        v += floor(d * t) - floor(d * t - a)
+    for m in P['m']:
+        v += floor(2 * (m * t - a)) - floor(m * t - a)
+    return v
+
+
+def mu(s, t):
+    """min over alpha in [0,1) of Phi_s(alpha, t); exact for rational t."""
+    P = PAR[s]
+    bps = {Fr(0)} | {(A * t) % 1 for A in [P['D']] + P['d']} \
+        | {(m * t + Fr(1, 2)) % 1 for m in P['m']}
+    bps = sorted(bps) + [Fr(1)]
+    vals = []
+    for x, y in zip(bps, bps[1:]):
+        vals += [Phi(s, x, t), Phi(s, (x + y) / 2, t)]
+    return min(vals)
+
+
+def mu_table(s):
+    """List of (left endpoint b, value) of the step function mu_s on [0,1)."""
+    L = 2 * PAR[s]['m'][-1]
+    fr = sorted({Fr(h, l) for l in range(1, L + 1) for h in range(l + 1)})
+    steps = []
+    for x, y in zip(fr, fr[1:]):
+        v = mu(s, (x + y) / 2)
+        if not steps or steps[-1][1] != v:
+            steps.append((x, v))
+    return steps
+
+
+TABLE = {  # Table A.1 of the paper: (left endpoint, value)
+    2: [(0, 0), ('1/6', 1), ('1/4', 3), ('1/3', 4), ('1/2', 6), ('2/3', 7), ('3/4', 9)],
+    3: [(0, 0), ('1/12', 2), ('1/11', 3), ('1/10', 4), ('1/9', 5), ('1/8', 6), ('1/6', 7),
+        ('2/11', 8), ('1/5', 9), ('1/4', 11), ('3/11', 12), ('3/10', 13), ('1/3', 14),
+        ('4/11', 15), ('3/8', 16), ('2/5', 17), ('4/9', 18), ('5/11', 19), ('1/2', 22),
+        ('6/11', 23), ('7/12', 25), ('5/8', 26), ('7/11', 27), ('2/3', 28), ('7/10', 30),
+        ('3/4', 32), ('7/9', 33), ('9/11', 34), ('5/6', 36), ('8/9', 37), ('9/10', 38),
+        ('10/11', 39)]}
+
+
+def ivq(q):
+    q = Fr(q)
+    return iv.mpf(q.numerator) / iv.mpf(q.denominator)
+
+
+def _fr(t):
+    sign, man, exp, _ = t
+    v = Fr(int(man)) * Fr(2) ** exp
+    return -v if sign else v
+
+
+def lo(x):
+    """Exact lower endpoint (a Fraction) of an mpmath interval."""
+    return _fr(x._mpi_[0])
+
+
+def hi(x):
+    """Exact upper endpoint (a Fraction) of an mpmath interval."""
+    return _fr(x._mpi_[1])
+
+
+def show(q, up):
+    """Decimal string that is a valid upper (up=True) or lower bound for q."""
+    k = 10 ** 6
+    v = -((-q * k) // 1) if up else (q * k) // 1
+    return f'{v / k:.6f}'
+
+
+def G_lower(s, K=10):
+    """Lower bound for G_s = -M log 2 + sum_i Delta_i sum_k (1/(k+b_i) - 1/(k+1))."""
+    st = mu_table(s)
+    M = sum(PAR[s]['m'])
+    tot = -M * iv.log(2)
+    for (b, v), (_, v0) in zip(st[1:], st[:-1]):
+        dl = v - v0
+        assert dl > 0
+        part = sum(Fr(1) / (k + b) - Fr(1, k + 1) for k in range(K))
+        tot += dl * (ivq(part) + iv.log(ivq(Fr(K + 1) / (K + b))))
+    return tot
+
+
+def l_iv(x):
+    x = Fr(x)
+    return ivq(0) if x == 0 else ivq(x) * iv.log(ivq(abs(x)))
+
+
+def Psi_iv(s, w):
+    P = PAR[s]
+    w = Fr(w)
+    D = P['D']
+    v = l_iv(D) + l_iv(w - D) - l_iv(w) - ivq(s * w) * iv.log(2)
+    for d, m in zip(P['d'], P['m']):
+        v += l_iv(d) - l_iv(d - w) + l_iv(m - w) + ivq(m - w) * iv.log(2)
+    return v
+
+
+def rho_bounds(s, x, y):
+    """Bounds (lo, hi) for rho_s(w)/4^s on [x, y], an interval with no m_i inside.
+    hi = None means +infinity.  Psi_s'(w) = log(rho_s(w)/4^s)."""
+    P = PAR[s]
+    lo = Fr(x - P['D'], x)
+    hi = Fr(y - P['D'], y)
+    for c, m in zip(P['d'], P['m']):
+        if x >= m:                      # (w-c)/(w-m) decreasing
+            flo, fhi = (y - c) / (y - m), (None if x == m else (x - c) / (x - m))
+        else:                           # y <= m: (w-c)/(m-w) increasing
+            flo, fhi = (x - c) / (m - x), (None if y == m else (y - c) / (m - y))
+        lo *= flo
+        hi = None if (hi is None or fhi is None) else hi * fhi
+    k = 4 ** s
+    return lo / k, (None if hi is None else hi / k)
+
+
+def sup_psi(s, a, b, tol=Fr(1, 10**4)):
+    """Rigorous upper bound for sup Psi_s on [a, b] (no m_i in the interior)."""
+    best = None
+    stack = [(Fr(a), Fr(b))]
+    while stack:
+        x, y = stack.pop()
+        rlo, rhi = rho_bounds(s, x, y)
+        if rlo >= 1:
+            cand = hi(Psi_iv(s, y))              # Psi increasing on [x, y]
+        elif rhi is not None and rhi <= 1:
+            cand = hi(Psi_iv(s, x))              # Psi decreasing on [x, y]
+        elif rhi is not None and y - x <= tol:
+            # Psi(w) <= Psi(x) + (w - x) * sup Psi' on [x, y]
+            cand = max(hi(Psi_iv(s, x)), hi(Psi_iv(s, y))) + hi(ivq(y - x) * iv.log(ivq(rhi)))
+        else:
+            mid = (x + y) / 2
+            stack += [(x, mid), (mid, y)]
+            continue
+        best = cand if best is None else max(best, cand)
+    return best
+
+
+def sup_psi_from(s, w0):
+    """Upper bound for sup Psi_s on [w0, infinity)."""
+    P = PAR[s]
+    m = P['m']
+    top = m[-1] + 1
+    # on [m_s + 1, oo): each (w-d_i)/(w-m_i) decreases, (w-D)/w < 1,
+    # and at w = m_s + 1 the product is < 4^s, so Psi_s decreases there.
+    prod = Fr(1)
+    for d, mm in zip(P['d'], m):
+        prod *= Fr(top - d, top - mm)
+    assert prod < 4 ** s
+    cuts = sorted({Fr(w0)} | {Fr(x) for x in m if x > w0} | {Fr(top)})
+    return max(sup_psi(s, x, y) for x, y in zip(cuts, cuts[1:]))
+
+
+def part_A():
+    ok = True
+    print('Part A: numerical inequalities (rigorous)')
+    for s in (2, 3):
+        st = mu_table(s)
+        tab = [(Fr(b), v) for b, v in TABLE[s]]
+        same = (st == tab)
+        ok &= same
+        P = PAR[s]
+        G = lo(G_lower(s))                       # exact Fractions from here on
+        A = sup_psi_from(s, P['m'][0])
+        B = sup_psi_from(s, P['m'][1])
+        Pm1 = lo(Psi_iv(s, P['m'][0]))
+        print(f'  s={s}: Table A.1 reproduced: {same}  ({len(st)} intervals)')
+        print(f'        G_s      >= {show(G, False)}')
+        print(f'        A_s      <= {show(A, True)}')
+        print(f'        B_s      <= {show(B, True)}')
+        print(f'        Psi(m_1) >= {show(Pm1, False)}')
+        marg = G - P['dstar'] - A
+        print(f'        G_s - d* - A_s >= {show(marg, False)}   (> 0 required)')
+        ok &= marg > 0
+        nv = Pm1 - (Fr(1, 40) if s == 2 else 0) - B
+        lab = 'Psi_2(5) - 1/40 - B_2' if s == 2 else 'Psi_3(13) - B_3'
+        print(f'        {lab} >= {show(nv, False)}   (> 0 required)')
+        ok &= nv > 0
+    print('  ALL INEQUALITIES HOLD' if ok else '  FAILURE')
+    return ok
+
+
+# ---------------------------------------------------------------- Part B
+def ff(N, j):
+    r = 1
+    for i in range(j):
+        r *= N - i
+    return r
+
+
+def odf(M):
+    r = 1
+    for i in range(1, 2 * M, 2):
+        r *= i
+    return r
+
+
+def qraw(s, n):
+    P = PAR[s]
+    J = P['d'][-1] * n + 1
+    out = []
+    for j in range(J + 1):
+        v = (-1) ** j * comb(P['D'] * n, j) * 2 ** (s * j)
+        for d in P['d']:
+            v *= ff(d * n + 1, j)
+        for m in P['m']:
+            v *= odf(m * n - j)
+        out.append(v)
+    return out
+
+
+def primes_upto(N):
+    sv = bytearray([1]) * (N + 1)
+    sv[0:2] = b'\x00\x00'
+    for i in range(2, isqrt(N) + 1):
+        if sv[i]:
+            sv[i * i::i] = bytearray(len(sv[i * i::i]))
+    return [i for i in range(N + 1) if sv[i]]
+
+
+def ilog(x, p):
+    k, y = 0, p
+    while y <= x:
+        k, y = k + 1, y * p
+    return k
+
+
+def Dn(s, n):
+    P = PAR[s]
+    D, d1 = P['D'], P['d'][0]
+    v = 2 ** (2 * s * ilog(D * n + 1, 2) + 2 * s)
+    for p in primes_upto(P['B'] * n):
+        if p == 2:
+            continue
+        if p * p <= 2 * D * n:
+            v *= p ** (s * ilog(2 * D * n, p))
+        elif p <= d1 * n + 1:
+            v *= p ** s
+        else:
+            v *= p ** (s - 1)
+    return v
+
+
+def R_simple(s, n, k, t):
+    """R(k,t) = -(Dn)! Res_{z=t+1/2} G_k(z) for m_1 n <= t < m_2 n (simple pole)."""
+    P = PAR[s]
+    z = Fr(2 * t + 1, 2)
+    v = Fr(1, 2 ** (s * k)) * W(s, k - z)
+    for i, (d, m) in enumerate(zip(P['d'], P['m'])):
+        v *= factorial(d * n + 1)
+        for u in range(d * n + 2, k + 1):
+            v *= (u - z)
+        if k <= m * n:
+            for u in range(k, m * n):
+                v *= (2 * u + 1 - 2 * z)
+        else:
+            for u in range(m * n, k):
+                v *= Fr(-1, 2) if (i == 0 and u == t) else 1 / (2 * u + 1 - 2 * z)
+    for j in range(P['D'] * n + 1):
+        v /= (z - j)
+    return -factorial(P['D'] * n) * v
+
+
+def part_B():
+    ok = True
+    print('Part B: sanity checks of the construction (exact, small n)')
+    for s in (2, 3):
+        P = PAR[s]
+        D, m1, m2 = P['D'], P['m'][0], P['m'][1]
+        for n in range(1, 5):
+            q = qraw(s, n)
+            g = reduce(gcd, q)
+            Q = [x // g for x in q]
+            J = len(Q) - 1
+
+            def c(k):
+                return sum(Fr(Q[j], 4 ** (s * j)) * W(s, k - j) / comb(2 * (k - j), k - j) ** s
+                           for j in range(J + 1))
+            gap = all(c(k) == 0 for k in range(D * n + 1, m1 * n + 1)) and c(m1 * n + 1) != 0
+            res = all(g * c(k) == sum(R_simple(s, n, k, t) for t in range(m1 * n, k))
+                      for k in range(m1 * n + 1, m2 * n + 1))
+            Qv = sum(Fr(Q[j], 4 ** (s * j)) for j in range(J + 1))
+            Pv = sum(W(s, m) * Fr(1, comb(2 * m, m) ** s) *
+                     sum(Fr(Q[j], 4 ** (s * j)) for j in range(min(J, D * n - m) + 1))
+                     for m in range(D * n + 1))
+            dd = Dn(s, n)
+            integ = (dd * Qv).denominator == 1 and (dd * Pv).denominator == 1
+            print(f'  s={s} n={n}: gap {gap}, residue formula {res}, integrality {integ}')
+            ok &= gap and res and integ
+    for n in (3, 5, 7):          # Beta-moment identity, s = 2
+        a = Fr(2 * n - 1, 2)
+        R0 = abs(R_simple(2, n, 5 * n + 1, 5 * n))
+        r, good = Fr(1), True
+        for m in range(n):
+            good &= abs(R_simple(2, n, 5 * n + m + 1, 5 * n + m)) / R0 == r
+            r *= ((a + m) / (m + 1) * Fr(2 * n + 1 + 2 * m, 2) / Fr(10 * n + 3 + 2 * m, 2)
+                  * Fr(4 * n - 1 + 2 * m, 2) / max(n - 1 - m, 1) / 16)
+        print(f'  Beta-moment identity, s=2, n={n}: {good}')
+        ok &= good
+    print('  ALL CHECKS PASSED' if ok else '  FAILURE')
+    return ok
+
+
+if __name__ == '__main__':
+    a = part_A()
+    b = part_B()
+    raise SystemExit(0 if (a and b) else 1)
+\end{lstlisting}
+
+\section{Proof of \texorpdfstring{Remark~\ref{rem:nopnt}}{Remark 6.1}}\label{app:nopnt}
+
+\subsection{Chebyshev's bound}
+Write $\vartheta(x)=\sum_{p\le x}\log p$, with $p$ ranging over the
+primes. For an integer $N\ge1$, each prime in $(N,2N]$ divides
+$\binom{2N}{N}$. Hence
+\[
+ \vartheta(2N)-\vartheta(N)\le\log\binom{2N}{N}\le 2N\log2.
+\]
+Summing over dyadic intervals gives
+$\vartheta(2^k)\le(2^{k+1}-2)\log2$. Bounding a real $x\ge1$ by
+the next power of two yields $\vartheta(x)=O(x)$.
+
+\subsection{Mertens' estimate}
+By Legendre's formula, for an integer $N\ge2$,
+\[
+ \log N!=\sum_{p\le N}\left\lfloor\frac Np\right\rfloor\log p+
+   \sum_{p\le N}\log p\sum_{k\ge2}\left\lfloor\frac N{p^k}\right\rfloor.
+\]
+Removing the floors in the first sum costs at most
+$\vartheta(N)=O(N)$. The second sum is nonnegative and at most
+\[
+ N\sum_p\frac{\log p}{p(p-1)}
+ \le 2N\sum_{m\ge2}\frac{\log m}{m^2}=O(N).
+\]
+Using $\log N!=N\log N-N+O(\log(N+2))$ and dividing by $N$ gives
+$\sum_{p\le N}(\log p)/p=\log N+O(1)$. Taking $N=\lfloor x\rfloor$
+extends this to real $x\ge2$:
+\begin{equation}\label{eq:app-mertens}
+ \sum_{p\le x}\frac{\log p}{p}=\log x+O(1).
+\end{equation}
+
+\subsection{A logarithmic average over odd integers}
+Let $h:(0,\infty)\to\mathbb R$ be bounded and vanish on $(B,\infty)$
+for some $B>0$. Suppose that on each $[\eta,B]$, with $0<\eta<B$,
+it is constant on the open intervals of a finite partition.
+We prove
+\begin{equation}\label{eq:app-average}
+ \lim_{X\to\infty}\frac{2}{\log X}
+ \sum_{\substack{1\le n\le X\\ n\ \mathrm{odd}}}\frac{1}{n^2}
+     \sum_p h(p/n)\log p
+ =\int_0^\infty h(x)\,dx.
+\end{equation}
+For $h=\mathbf 1_{(a,b]}$ with $0<a<b$, interchange the finite sums.
+Only $p\le bX$ can contribute. If $p\le aX$, the interval of
+admissible $n$ is $p/b\le n<p/a$. Comparing the sum over odd integers
+with the integral of $u^{-2}$ gives
+\begin{equation}\label{eq:app-odd-lattice}
+ \sum_{\substack{p/b\le n<p/a\\ n\ge1,\ n\ \mathrm{odd}}}\frac1{n^2}
+ =\frac12\int_{p/b}^{p/a}\frac{du}{u^2}+O_{a,b}(p^{-2})
+ =\frac{b-a}{2p}+O_{a,b}(p^{-2}).
+\end{equation}
+For $p/b\ge4$, attach $[n,n+2)$ to each admissible odd integer $n$.
+The integral over this interval lies between $2/(n+2)^2$ and
+$2/n^2$. The sum of the differences between these bounds telescopes.
+The union differs from $[p/b,p/a)$ only in endpoint pieces of total
+length at most $4$, whose integrals are $O_{a,b}(p^{-2})$.
+If there is no admissible odd integer, the interval has length at most
+$2$ once $p/b\ge 4$, which gives the same error bound. The finitely
+many smaller $p$ are absorbed into the implied constant.
+
+For $aX<p\le bX$, the inner sum is at most the unrestricted sum in
+\eqref{eq:app-odd-lattice}, so it is $O_{a,b}(1/p)$. By
+\eqref{eq:app-mertens} the contribution of these primes to the
+unnormalized double sum is $O_{a,b}(1)$. For $p\le aX$ the main term
+is $(b-a)\log X/2+O_{a,b}(1)$ by \eqref{eq:app-mertens}, and the
+errors in \eqref{eq:app-odd-lattice} sum to $O_{a,b}(1)$ because
+$\sum_p(\log p)/p^2<\infty$. This proves \eqref{eq:app-average} for
+the indicator of $(a,b]$.
+
+Linearity gives the result for finite sums of such indicators. A
+change in the value at a single point $x_0>0$ alters the unnormalized
+sum by $O_{x_0}(\sum_p(\log p)/p^2)$, since $p/n=x_0$ determines at most
+one $n$ for each $p$ and gives $1/n^2=x_0^2/p^2$.
+Thus \eqref{eq:app-average} also holds for
+$h_\eta=h\mathbf 1_{[\eta,B]}$.
+If $H$ bounds $|h|$, the omitted prime sum for each $n$ has
+absolute value at most $H\vartheta(\eta n)=O(H\eta n)$.
+The harmonic sum over the odd integers satisfies
+\[
+ 2\sum_{\substack{1\le n\le X\\n\ \mathrm{odd}}}\frac1n
+   =\log X+O(1),
+\]
+as follows by subtracting the even terms from the full harmonic sum.
+The difference between the normalized averages for $h$ and $h_\eta$
+is therefore $O(H\eta)$, and the integrals differ by at most
+$H\eta$. Letting $\eta\downarrow0$ proves \eqref{eq:app-average}.
+
+\subsection{Application to the arithmetic factor}
+In the proof of Proposition~\ref{prop:arith}, before applying the
+prime number theorem, the valuation estimates give
+\[
+ E_s(n)\ge -M\log2+\frac1n\sum_ph_s(p/n)\log p
+      -O\biggl(\frac{\log n}{\sqrt n}\biggr).
+\]
+Here $h_s(x)=\mu_s(\{1/x\})-c_s(x)$ is bounded and vanishes for
+$x>B_s$. On each $[\eta,B_s]$, the integer part of $1/x$ takes
+only finitely many values and $\mu_s$ has finitely many jumps, so
+$h_s$ satisfies the hypotheses of \eqref{eq:app-average}.
+Substituting $x=1/(k+t)$ on each interval with
+$\lfloor 1/x\rfloor=k$ gives
+\[
+\begin{aligned}
+ \int_0^\infty \mu_s(\{1/x\})\,dx
+ &=\sum_{k\ge0}\int_0^1\frac{\mu_s(t)}{(k+t)^2}\,dt\\
+ &=\sum_i\Delta_i\sum_{k\ge0}
+       \left(\frac{1}{k+b_i}-\frac{1}{k+1}\right).
+\end{aligned}
+\]
+Here $\mu_s=\sum_i\Delta_i\mathbf 1_{[b_i,1)}$, with positive
+$\Delta_i$ and $b_i$. The nonnegative sums can be interchanged,
+and each inner series converges by comparison with $k^{-2}$.
+Since $\int_0^\infty c_s(x)\,dx=d^*$, it follows that
+$-M\log2+\int_0^\infty h_s(x)\,dx=G_s-d^*$.
+
+Multiply the lower bound for $E_s(n)$ by $2/(n\log X)$ and sum
+over odd $n\le X$. Any finite initial segment contributes
+$O(1/\log X)$, and the error tends to zero because
+$\sum_{n\ge2}(\log n)n^{-3/2}<\infty$. By \eqref{eq:app-average}
+and the odd harmonic sum estimate,
+\begin{equation}\label{eq:app-energy}
+ \liminf_{X\to\infty}\frac{2}{\log X}
+ \sum_{\substack{1\le n\le X\\n\ \mathrm{odd}}}\frac{E_s(n)}n
+ \ge G_s-d^*.
+\end{equation}
+Choose $0<\varepsilon<G_s-d^*-A_s$, which is possible by
+Table~\ref{tab:num}. If only finitely many odd $n$ satisfied
+$E_s(n)>A_s+\varepsilon$, the odd harmonic sum estimate would
+give an upper limit of at most $A_s+\varepsilon$ for the
+average in \eqref{eq:app-energy}. This is a contradiction.
+
+Along the resulting infinite sequence of odd $n$, the identity
+in Section~\ref{sec:proof} and Proposition~\ref{prop:upper} give
+\[
+ |q_n\xi_s-p_n|\le
+   \exp\bigl(-\varepsilon n+O(\log n)\bigr)\longrightarrow0.
+\]
+Proposition~\ref{prop:nonzero} ensures that the linear forms are
+eventually nonzero on this sequence. If $\xi_s=a/b$ with
+$a,b\in\Z$ and $b\ge1$, then $b(q_n\xi_s-p_n)$ would be
+a sequence of nonzero integers tending to zero. The contradiction
+proves irrationality for each $s$, using \eqref{eq:red} to pass
+from $\xi_s$ to $S_s$.
+
+\begin{thebibliography}{9}
+\bibitem{AFG} K. Adegoke, R. Frontczak and T. Goy,
+\emph{On a family of infinite series with reciprocal Catalan numbers},
+Axioms \textbf{11} (2022), 165,
+\href{https://doi.org/10.3390/axioms11040165}{doi:10.3390/axioms11040165}.
+\bibitem{AGJMV} T. Amdeberhan, X. Guan, L. Jiu, V. H. Moll and C. Vignat,
+\emph{A series involving Catalan numbers: proofs and demonstrations},
+Elem. Math. \textbf{71} (2016), 109--121,
+\href{https://doi.org/10.4171/EM/306}{doi:10.4171/EM/306}.
+\bibitem{Ap} R. Ap\'ery,
+\emph{Irrationalit\'e de $\zeta(2)$ et $\zeta(3)$},
+Ast\'erisque \textbf{61} (1979), 11--13,
+\href{https://www.numdam.org/item/AST_1979__61__11_0/}{NUMDAM}.
+\bibitem{Be} F. Beukers,
+\emph{A note on the irrationality of $\zeta(2)$ and $\zeta(3)$},
+Bull. London Math. Soc. \textbf{11} (1979), 268--272,
+\href{https://doi.org/10.1112/blms/11.3.268}{doi:10.1112/blms/11.3.268}.
+\bibitem{DHK22} S. David, N. Hirata-Kohno and M. Kawashima,
+\emph{Generalized hypergeometric $G$-functions take linear independent values},
+preprint (2022), \href{https://arxiv.org/abs/2203.00207}{arXiv:2203.00207}.
+\bibitem{DHK26} S. David, N. Hirata-Kohno and M. Kawashima,
+\emph{Linear independence of values of hypergeometric functions and arithmetic Gevrey series},
+Acta Arith. (2026),
+\href{https://doi.org/10.4064/aa251128-5-7}{doi:10.4064/aa251128-5-7};
+\href{https://arxiv.org/abs/2511.06534}{arXiv:2511.06534}.
+\bibitem{Nesterenko} Yu. V. Nesterenko,
+\emph{Hermite--Pad\'e approximants of generalized hypergeometric functions},
+Russian Acad. Sci. Sb. Math. \textbf{83} (1995), 189--219; Russian original:
+Mat. Sb. \textbf{185} (1994), no.~10, 39--72.
+\href{https://www.mathnet.ru/eng/sm932}{Math-Net.Ru: sm932}.
+\bibitem{CentralBinomial} \emph{The irrationality of the sum of the squares of the reciprocals of the central binomial coefficients},
+\href{https://github.com/tyenopa/squared-central-binomial-irrationality/releases/tag/v4.1}{GitHub release v4.1}, December 6, 2026.
+\end{thebibliography}
+\end{document}

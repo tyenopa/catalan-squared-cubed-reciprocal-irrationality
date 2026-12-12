@@ -1,0 +1,272 @@
+CatalanIrrationality.A10_nonzero_and_analytic_upper (c : CatalanIrrationality.Case) :
+  ∃ C,
+    0 < C ∧
+      ∃ N,
+        ∀ (n : ℕ),
+          N ≤ n →
+            Odd n →
+              CatalanIrrationality.L_val c n ≠ 0 ∧
+                |↑(CatalanIrrationality.gcdCoeff c n) * CatalanIrrationality.L_val c n| / ↑n.factorial ^ c.M ≤
+                  (↑n + 2) ^ C * Real.exp (↑n * CatalanIrrationality.A_const c)
+CatalanIrrationality.A1_half_factorial_and_stirling :
+  (∀ (N : ℕ),
+      ↑N.factorial / (2 * ↑N + 1) ≤ ∏ v ∈ Finset.Icc 1 N, (↑v - 1 / 2) ∧
+        ∏ v ∈ Finset.Icc 1 N, (↑v - 1 / 2) ≤ ↑N.factorial) ∧
+    ∃ C, 0 < C ∧ ∀ (N : ℕ), |Real.log ↑N.factorial - (↑N * Real.log ↑N - ↑N)| ≤ C * Real.log (↑N + 2)
+CatalanIrrationality.A2_U_telescoping (c : CatalanIrrationality.Case) (n t h : ℕ) (hn : 1 ≤ n) (ht : c.m1 * n ≤ t)
+  (hh : 1 ≤ h) :
+  ↑(CatalanIrrationality.U_reg c n (t + h) t 0) =
+    (↑(CatalanIrrationality.U_reg c n (t + 1) t 0) * (4 ^ (c.s * (h - 1)))⁻¹ *
+        ∏ j ∈ Finset.Ico 1 h, (1 + 1 / (2 * ↑j)) ^ c.s) *
+      (CatalanIrrationality.W_real c (↑h - 1 / 2) / CatalanIrrationality.W_real c (1 / 2))
+CatalanIrrationality.A3_U_base_size (c : CatalanIrrationality.Case) :
+  ∃ C,
+    0 < C ∧
+      ∀ (n t : ℕ),
+        1 ≤ n →
+          c.m1 * n ≤ t →
+            |Real.log (↑(c.D * n).factorial * |↑(CatalanIrrationality.U_reg c n (t + 1) t 0)| / ↑n.factorial ^ c.M) -
+                  ↑n * CatalanIrrationality.Psi c (↑t / ↑n)| ≤
+              C * Real.log (↑n + ↑t + 2)
+CatalanIrrationality.A4_residue_upper_bound (c : CatalanIrrationality.Case) :
+  ∃ C,
+    0 < C ∧
+      ∀ (n t h : ℕ),
+        1 ≤ n →
+          c.m1 * n ≤ t →
+            1 ≤ h →
+              |↑(CatalanIrrationality.R_rat c n (t + h) t)| / ↑n.factorial ^ c.M ≤
+                Real.exp (↑n * CatalanIrrationality.Psi c (↑t / ↑n)) * (4 ^ (c.s * (h - 1)))⁻¹ * (↑n + ↑t + ↑h) ^ C
+CatalanIrrationality.A5_simple_pole_sum_and_sign (c : CatalanIrrationality.Case) :
+  0 < CatalanIrrationality.H_const c ∧
+    ∀ (n t : ℕ),
+      1 ≤ n →
+        c.m1 * n ≤ t →
+          t < c.m2 * n →
+            (Summable fun h => ↑(CatalanIrrationality.R_rat c n (t + (h + 1)) t)) ∧
+              ∑' (h : ℕ), ↑(CatalanIrrationality.R_rat c n (t + (h + 1)) t) =
+                  CatalanIrrationality.H_const c * ↑(CatalanIrrationality.R_rat c n (t + 1) t) ∧
+                match c with
+                | CatalanIrrationality.Case.s2 =>
+                  0 < (-1) ^ t * ↑(CatalanIrrationality.R_rat CatalanIrrationality.Case.s2 n (t + 1) t)
+                | CatalanIrrationality.Case.s3 =>
+                  0 < (-1) ^ (n + 1) * ↑(CatalanIrrationality.R_rat CatalanIrrationality.Case.s3 n (t + 1) t)
+CatalanIrrationality.A6_double_sum_upper_and_exchange (c : CatalanIrrationality.Case) :
+  ∃ C,
+    0 < C ∧
+      ∀ (n : ℕ),
+        1 ≤ n →
+          (∀ (t : ℕ), c.m1 * n ≤ t → Summable fun h => |↑(CatalanIrrationality.R_rat c n (t + (h + 1)) t)|) ∧
+            (Summable fun t =>
+                ∑' (h : ℕ), |↑(CatalanIrrationality.R_rat c n (c.m1 * n + t + (h + 1)) (c.m1 * n + t))|) ∧
+              ↑(CatalanIrrationality.gcdCoeff c n) * CatalanIrrationality.L_val c n =
+                  ∑' (t : ℕ) (h : ℕ), ↑(CatalanIrrationality.R_rat c n (c.m1 * n + t + (h + 1)) (c.m1 * n + t)) ∧
+                |↑(CatalanIrrationality.gcdCoeff c n) * CatalanIrrationality.L_val c n| / ↑n.factorial ^ c.M ≤
+                    (↑n + 2) ^ C * Real.exp (↑n * CatalanIrrationality.A_const c) ∧
+                  (∑' (t : ℕ) (h : ℕ), |↑(CatalanIrrationality.R_rat c n (c.m2 * n + t + (h + 1)) (c.m2 * n + t))|) /
+                      ↑n.factorial ^ c.M ≤
+                    (↑n + 2) ^ C * Real.exp (↑n * CatalanIrrationality.Bstar_const c)
+CatalanIrrationality.A7_leading_band_s3 :
+  ∃ N, ∀ (n : ℕ), N ≤ n → CatalanIrrationality.L_val CatalanIrrationality.Case.s3 n ≠ 0
+CatalanIrrationality.A8_beta_moment_identity_s2 :
+  (∀ (n j : ℕ),
+      3 ≤ n →
+        j < n →
+          |↑(CatalanIrrationality.R_rat CatalanIrrationality.Case.s2 n (5 * n + j + 1) (5 * n + j))| /
+              |↑(CatalanIrrationality.R_rat CatalanIrrationality.Case.s2 n (5 * n + 1) (5 * n))| =
+            (∏ r ∈ Finset.range j, (↑n - 1 / 2 + ↑r)) / ↑j.factorial * CatalanIrrationality.T_moment n j) ∧
+    ∃ C, ∀ (n : ℕ), 3 ≤ n → |(↑n - 1 / 2) * CatalanIrrationality.T_moment n 1 - ↑n / 40| ≤ C
+CatalanIrrationality.A9_leading_band_s2_odd :
+  (∀ (n : ℕ),
+      3 ≤ n →
+        Odd n →
+          Real.exp (-(↑n - 1 / 2) * CatalanIrrationality.T_moment n 1) ≤
+            ∑ j ∈ Finset.range n,
+              (-1) ^ j *
+                (|↑(CatalanIrrationality.R_rat CatalanIrrationality.Case.s2 n (5 * n + j + 1) (5 * n + j))| /
+                  |↑(CatalanIrrationality.R_rat CatalanIrrationality.Case.s2 n (5 * n + 1) (5 * n))|)) ∧
+    ∃ N, ∀ (n : ℕ), N ≤ n → Odd n → CatalanIrrationality.L_val CatalanIrrationality.Case.s2 n ≠ 0
+CatalanIrrationality.B1_param_identities (c : CatalanIrrationality.Case) (n : ℕ) (hn : 1 ≤ n) :
+  Even c.D ∧ c.m1 = c.D + 1 ∧ ∑ i, (c.m i - c.d i) = c.D ∧ c.J n ≤ c.D * n ∧ ∀ (i : Fin c.s), c.J n ≤ c.d i * n + 1
+CatalanIrrationality.B2_summable_and_reduction (c : CatalanIrrationality.Case) :
+  (Summable fun m => (↑(catalan m))⁻¹ ^ c.s) ∧
+    (Summable fun m => CatalanIrrationality.W_real c ↑m * (↑m.centralBinom ^ c.s)⁻¹) ∧
+      match c with
+      | CatalanIrrationality.Case.s2 =>
+        15 * CatalanIrrationality.S_sum CatalanIrrationality.Case.s2 =
+          4 + 12 * CatalanIrrationality.xi_sum CatalanIrrationality.Case.s2
+      | CatalanIrrationality.Case.s3 =>
+        63 * CatalanIrrationality.S_sum CatalanIrrationality.Case.s3 =
+          -8 + 72 * CatalanIrrationality.xi_sum CatalanIrrationality.Case.s3
+CatalanIrrationality.B3_gcd_and_series (c : CatalanIrrationality.Case) (n : ℕ) (hn : 1 ≤ n) :
+  0 < CatalanIrrationality.gcdCoeff c n ∧
+    Odd (CatalanIrrationality.gcdCoeff c n) ∧
+      (∀ j ≤ c.J n, ↑(CatalanIrrationality.gcdCoeff c n) ∣ CatalanIrrationality.qCoeff c n j) ∧
+        (Summable fun k => ↑(CatalanIrrationality.cCoeff c n (c.D * n + 1 + k))) ∧
+          CatalanIrrationality.L_val c n = ∑' (k : ℕ), ↑(CatalanIrrationality.cCoeff c n (c.D * n + 1 + k))
+CatalanIrrationality.B4_pade_vanishing (c : CatalanIrrationality.Case) (n k : ℕ) (hn : 1 ≤ n) (hk1 : c.D * n < k)
+  (hk2 : k ≤ c.m1 * n) : CatalanIrrationality.cCoeff c n k = 0
+CatalanIrrationality.B4a_alternating_binom_sum (c : CatalanIrrationality.Case) (n k : ℕ) (hn : 1 ≤ n)
+  (hk1 : c.D * n < k) (hk2 : k ≤ c.m1 * n) :
+  ↑(CatalanIrrationality.gcdCoeff c n) * CatalanIrrationality.cCoeff c n k =
+    (2 ^ (c.s * k))⁻¹ *
+      ∑ j ∈ Finset.range (c.D * n + 1),
+        (-1) ^ j * ↑((c.D * n).choose j) * Polynomial.eval (↑j) (CatalanIrrationality.diffPoly c n k)
+CatalanIrrationality.B4b_diffPoly_degree_lt (c : CatalanIrrationality.Case) (n k : ℕ) (hn : 1 ≤ n) (hk1 : c.D * n < k)
+  (hk2 : k ≤ c.m1 * n) : (CatalanIrrationality.diffPoly c n k).natDegree < c.D * n
+CatalanIrrationality.B4c_fwdDiff_alternating_sum_eq_zero (N : ℕ) (hN : 1 ≤ N) (P : Polynomial ℚ)
+  (hdeg : P.natDegree < N) : ∑ j ∈ Finset.range (N + 1), (-1) ^ j * ↑(N.choose j) * Polynomial.eval (↑j) P = 0
+CatalanIrrationality.B5_algebraic_residue_sum (c : CatalanIrrationality.Case) (n k : ℕ) (hn : 1 ≤ n)
+  (hk : c.m1 * n < k) :
+  ↑(CatalanIrrationality.gcdCoeff c n) * CatalanIrrationality.cCoeff c n k =
+    ∑ t ∈ Finset.Ico (c.m1 * n) k, CatalanIrrationality.R_rat c n k t
+CatalanIrrationality.D1_two_adic_bounds (c : CatalanIrrationality.Case) (n : ℕ) (hn : 1 ≤ n) :
+  (∀ j ≤ c.J n,
+      ↑(padicValInt 2 (CatalanIrrationality.QCoeff c n j)) - 2 * ↑c.s * ↑j ≥ -(↑c.s * ↑(Nat.log 2 (c.D * n + 1) + 1))) ∧
+    ∀ m ≤ c.D * n, padicValNat 2 m.centralBinom = CatalanIrrationality.binDigitSum m
+CatalanIrrationality.D2_odd_prime_centralBinom_val (c : CatalanIrrationality.Case) (n m p : ℕ) (hn : 1 ≤ n)
+  (hm : m ≤ c.D * n) (hp : Nat.Prime p) (hodd : p ≠ 2) :
+  padicValNat p m.centralBinom ≤ Nat.log p (2 * c.D * n) ∧
+    (2 * c.D * n < p * p → padicValNat p m.centralBinom ≤ 1 ∧ (padicValNat p m.centralBinom = 1 → p ≤ 2 * m))
+CatalanIrrationality.D3_large_prime_cancellation (c : CatalanIrrationality.Case) (n p : ℕ) (hn : 1 ≤ n)
+  (hp : Nat.Prime p) (hp1 : c.d1 * n + 1 < p) (hp2 : p ≤ 2 * c.D * n) :
+  (∀ (m j : ℕ),
+      m ≤ c.D * n →
+        j ≤ Min.min (c.J n) (c.D * n - m) →
+          padicValNat p m.centralBinom = 1 → c.s ≤ padicValInt p (CatalanIrrationality.qCoeff c n j)) ∧
+    (c.B * n < p → padicValInt p (CatalanIrrationality.qCoeff c n (c.J n)) = 0) ∧
+      (p ≤ c.B * n → padicValInt p (CatalanIrrationality.qCoeff c n (c.J n)) ≤ c.s - 1)
+CatalanIrrationality.D4_denominators_integral (c : CatalanIrrationality.Case) (n : ℕ) (hn : 1 ≤ n) :
+  (↑(CatalanIrrationality.D_den c n) * CatalanIrrationality.Q_eval c n).den = 1 ∧
+    (↑(CatalanIrrationality.D_den c n) * CatalanIrrationality.P_eval c n).den = 1
+CatalanIrrationality.M1_chebyshev_theta_upper : ∃ C, 0 < C ∧ ∀ (x : ℝ), 1 ≤ x → Chebyshev.theta x ≤ C * x
+CatalanIrrationality.M2_mertens_first :
+  ∃ C, ∀ (x : ℝ), 2 ≤ x → |∑ p ∈ Finset.range (⌊x⌋₊ + 1) with Nat.Prime p, Real.log ↑p / ↑p - Real.log x| ≤ C
+CatalanIrrationality.M3_odd_logarithmic_average (h : ℝ → ℝ) (B H : ℝ) (hB : 0 < B) (hH : 0 ≤ H)
+  (hbdd : ∀ (x : ℝ), 0 < x → |h x| ≤ H) (hsupp : ∀ (x : ℝ), B < x → h x = 0)
+  (hstep :
+    ∀ (η : ℝ),
+      0 < η →
+        η < B →
+          ∃ pts,
+            List.Pairwise (fun x1 x2 => x1 < x2) pts ∧
+              pts.head? = Option.some η ∧
+                pts.getLast? = Option.some B ∧
+                  ∀ (i : ℕ) (hi : i + 1 < pts.length), ∃ v, ∀ (x : ℝ), pts[i] < x → x < pts[i + 1] → h x = v) :
+  Filter.Tendsto
+    (fun X =>
+      2 / Real.log ↑X *
+        ∑ n ∈ Finset.Icc 1 X with Odd n,
+          (↑n ^ 2)⁻¹ * ∑ p ∈ Finset.range (⌊B * ↑n⌋₊ + 1) with Nat.Prime p, h (↑p / ↑n) * Real.log ↑p)
+    Filter.atTop (nhds (∫ (x : ℝ) in 0..B, h x))
+CatalanIrrationality.M4_odd_E_arith_log_average_liminf (c : CatalanIrrationality.Case) (δ : ℝ) :
+  0 < δ →
+    ∃ X0,
+      ∀ (X : ℕ),
+        X0 ≤ X →
+          CatalanIrrationality.G_const c - ↑c.dStar - δ ≤
+            2 / Real.log ↑X * ∑ n ∈ Finset.Icc 1 X with Odd n, CatalanIrrationality.E_arith c n / ↑n
+CatalanIrrationality.N1_log_rat_enclosure_sound (x : ℚ) (hx : 0 < x) (K : ℕ) :
+  CatalanIrrationality.logBoundSpec x (CatalanIrrationality.logEnclose x K)
+CatalanIrrationality.N2_G_lower_bound (c : CatalanIrrationality.Case) :
+  ↑(CatalanIrrationality.G_bound c) ≤ CatalanIrrationality.G_const c
+CatalanIrrationality.N3_Psi_deriv_and_tail_decrease (c : CatalanIrrationality.Case) :
+  (∀ (w : ℝ),
+      ↑c.m1 < w →
+        (∀ (i : Fin c.s), w ≠ ↑(c.m i)) →
+          HasDerivAt (CatalanIrrationality.Psi c) (Real.log (CatalanIrrationality.rho c w / 4 ^ c.s)) w) ∧
+    ∃ δ, 0 < δ ∧ ∀ (w : ℝ), ↑c.ms + 1 ≤ w → Real.log (CatalanIrrationality.rho c w / 4 ^ c.s) ≤ -δ
+CatalanIrrationality.N4_Psi_sup_and_endpoint_bounds (c : CatalanIrrationality.Case) :
+  (∀ (w : ℝ), ↑c.m1 ≤ w → CatalanIrrationality.Psi c w ≤ ↑(CatalanIrrationality.A_bound c)) ∧
+    (∀ (w : ℝ), ↑c.m2 ≤ w → CatalanIrrationality.Psi c w ≤ ↑(CatalanIrrationality.Bstar_bound c)) ∧
+      CatalanIrrationality.A_const c ≤ ↑(CatalanIrrationality.A_bound c) ∧
+        CatalanIrrationality.Bstar_const c ≤ ↑(CatalanIrrationality.Bstar_bound c) ∧
+          ↑(CatalanIrrationality.Psi_m1_bound c) ≤ CatalanIrrationality.Psi c ↑c.m1
+CatalanIrrationality.N5_key_inequalities (c : CatalanIrrationality.Case) :
+  0 < CatalanIrrationality.G_const c - ↑c.dStar - CatalanIrrationality.A_const c ∧
+    match c with
+    | CatalanIrrationality.Case.s2 =>
+      CatalanIrrationality.Bstar_const CatalanIrrationality.Case.s2 <
+        CatalanIrrationality.Psi CatalanIrrationality.Case.s2 5 - 1 / 40
+    | CatalanIrrationality.Case.s3 =>
+      CatalanIrrationality.Bstar_const CatalanIrrationality.Case.s3 <
+        CatalanIrrationality.Psi CatalanIrrationality.Case.s3 13
+CatalanIrrationality.T1_integer_linear_form_factorization (c : CatalanIrrationality.Case) (n : ℕ) (hn : 1 ≤ n) :
+  ↑(CatalanIrrationality.qLin c n) * CatalanIrrationality.xi_sum c - ↑(CatalanIrrationality.pLin c n) =
+    Real.exp (-↑n * CatalanIrrationality.E_arith c n) *
+      (↑(CatalanIrrationality.gcdCoeff c n) * CatalanIrrationality.L_val c n / ↑n.factorial ^ c.M)
+CatalanIrrationality.T2_unbounded_odd_exponential_decay (c : CatalanIrrationality.Case) (δ : ℝ) :
+  0 < δ →
+    ∃ n,
+      1 ≤ n ∧
+        Odd n ∧
+          ↑(CatalanIrrationality.qLin c n) * CatalanIrrationality.xi_sum c - ↑(CatalanIrrationality.pLin c n) ≠ 0 ∧
+            |↑(CatalanIrrationality.qLin c n) * CatalanIrrationality.xi_sum c - ↑(CatalanIrrationality.pLin c n)| < δ
+CatalanIrrationality.T3_irrational_xi_and_S (c : CatalanIrrationality.Case) :
+  Irrational (CatalanIrrationality.xi_sum c) ∧ Irrational (CatalanIrrationality.S_sum c)
+CatalanIrrationality.V1_Phi_periodicity_and_legendre (c : CatalanIrrationality.Case) (p n j : ℕ) (hn : 1 ≤ n)
+  (hj : j ≤ c.J n) (hp : Nat.Prime p) (hodd : p ≠ 2) :
+  (∀ (α u : ℝ), CatalanIrrationality.Phi_val c (α + 1) u = CatalanIrrationality.Phi_val c α u) ∧
+    (∀ (α u : ℝ), CatalanIrrationality.Phi_val c α (u + 1) = CatalanIrrationality.Phi_val c α u + ↑c.M) ∧
+      ↑(padicValInt p (CatalanIrrationality.qCoeff c n j)) - ↑c.M * ↑(padicValNat p n.factorial) =
+        ∑ k ∈ Finset.Icc 1 (Nat.log p (2 * c.ms * n)), CatalanIrrationality.phi_shift c p k n j
+CatalanIrrationality.V2_gcd_valuation_all_primes (c : CatalanIrrationality.Case) (p n : ℕ) (hn : 1 ≤ n)
+  (hp : Nat.Prime p) (hodd : p ≠ 2) :
+  (∀ (k j : ℕ), 1 ≤ k → j ≤ c.J n → -↑c.s ≤ CatalanIrrationality.phi_shift c p k n j) ∧
+    (∀ (k j : ℕ), 1 ≤ k → j ≤ c.J n → 2 * c.ms * n < p ^ k → CatalanIrrationality.phi_shift c p k n j = 0) ∧
+      -↑c.s * ↑(Nat.log p (2 * c.ms * n)) ≤
+        ↑(padicValNat p (CatalanIrrationality.gcdCoeff c n)) - ↑c.M * ↑(padicValNat p n.factorial)
+CatalanIrrationality.V3_gcd_valuation_large_primes (c : CatalanIrrationality.Case) (p n : ℕ) (hn : 1 ≤ n)
+  (hp : Nat.Prime p) (hodd : p ≠ 2) (hplarge : √(2 * ↑c.ms * ↑n) + 2 < ↑p)
+  (hfarey : ∀ (l h : ℕ), 1 ≤ l → l ≤ 2 * c.ms → h ≤ l → 4 / ↑p < |Int.fract (↑n / ↑p) - ↑h / ↑l|) :
+  ↑(CatalanIrrationality.mu_tab_val c (Int.fract (↑n / ↑p))) ≤
+    ↑(padicValNat p (CatalanIrrationality.gcdCoeff c n)) - ↑c.M * ↑(padicValNat p n.factorial)
+CatalanIrrationality.V4_mu_table_sound (c : CatalanIrrationality.Case) :
+  (∀ (t α : ℝ),
+      0 ≤ t → t < 1 → 0 ≤ α → α < 1 → ↑(CatalanIrrationality.mu_tab_val c t) ≤ CatalanIrrationality.Phi_val c α t) ∧
+    (∀ (t : ℝ),
+        0 ≤ t →
+          t < 1 → ∃ α, 0 ≤ α ∧ α < 1 ∧ CatalanIrrationality.Phi_val c α t = ↑(CatalanIrrationality.mu_tab_val c t)) ∧
+      ∀ p ∈ CatalanIrrationality.mu_jumps c, 0 < p.2
+CatalanIrrationality.V5_excluded_primes_log_sum (c : CatalanIrrationality.Case) :
+  ∃ C,
+    0 < C ∧
+      ∀ (n : ℕ),
+        5 ≤ n →
+          ∑ p ∈ Finset.filter Nat.Prime (Finset.range (c.B * n + 1)) with
+              √(2 * ↑c.ms * ↑n) + 2 < ↑p ∧
+                ∃ l h, 1 ≤ l ∧ l ≤ 2 * c.ms ∧ h ≤ l ∧ |Int.fract (↑n / ↑p) - ↑h / ↑l| ≤ 4 / ↑p,
+              Real.log ↑p ≤
+            C * Real.log ↑n
+CatalanIrrationality.V6_E_arith_lower_by_prime_sum (c : CatalanIrrationality.Case) :
+  ∃ K,
+    0 < K ∧
+      ∃ N,
+        ∀ (n : ℕ),
+          N ≤ n →
+            -↑c.M * Real.log 2 +
+                  (↑n)⁻¹ *
+                    ∑ p ∈ Finset.range (c.B * n + 1) with Nat.Prime p,
+                      CatalanIrrationality.h_step c (↑p / ↑n) * Real.log ↑p -
+                K * (Real.log ↑n / √↑n) ≤
+              CatalanIrrationality.E_arith c n
+CatalanIrrationality.V7_h_step_properties_and_integral (c : CatalanIrrationality.Case) :
+  (∃ H, 0 ≤ H ∧ ∀ (x : ℝ), 0 < x → |CatalanIrrationality.h_step c x| ≤ H) ∧
+    (∀ (x : ℝ), ↑c.B < x → CatalanIrrationality.h_step c x = 0) ∧
+      (∀ (η : ℝ),
+          0 < η →
+            η < ↑c.B →
+              ∃ pts,
+                List.Pairwise (fun x1 x2 => x1 < x2) pts ∧
+                  pts.head? = Option.some η ∧
+                    pts.getLast? = Option.some ↑c.B ∧
+                      ∀ (i : ℕ) (hi : i + 1 < pts.length),
+                        ∃ v, ∀ (x : ℝ), pts[i] < x → x < pts[i + 1] → CatalanIrrationality.h_step c x = v) ∧
+        -↑c.M * Real.log 2 + ∫ (x : ℝ) in 0..↑c.B, CatalanIrrationality.h_step c x =
+          CatalanIrrationality.G_const c - ↑c.dStar
+CatalanIrrationality.V8_AVG_infinitely_many_good_odd (c : CatalanIrrationality.Case) :
+  ∃ ε, 0 < ε ∧ ∀ (N : ℕ), ∃ n, N ≤ n ∧ Odd n ∧ CatalanIrrationality.A_const c + ε < CatalanIrrationality.E_arith c n
+irrational_sum_inv_catalan_cube : Irrational (∑' (m : ℕ), (↑(catalan m))⁻¹ ^ 3)
+irrational_sum_inv_catalan_sq : Irrational (∑' (m : ℕ), (↑(catalan m))⁻¹ ^ 2)
+summable_inv_catalan_cube : Summable fun m => (↑(catalan m))⁻¹ ^ 3
+summable_inv_catalan_sq : Summable fun m => (↑(catalan m))⁻¹ ^ 2

@@ -1,0 +1,15 @@
+From the shared workspace (the paths are identical to those in the command traces):
+bash work/m4-acceptance/build.sh
+PYTHONDONTWRITEBYTECODE=1 python3 work/m4-acceptance/statements.py "$HOME"/Downloads/*/CatalanIrrationalityLean_M0_20261210.zip > outputs/m4-acceptance/statements.log
+export PATH="$HOME/.elan/toolchains/leanprover--lean4---v4.36.0/bin:$PATH"
+root="$PWD"
+cd work/m1-acceptance/m0/CatalanIrrationalityLean
+lake env lean "$root/work/m4-acceptance/CompareTypes.lean" > "$root/outputs/m4-acceptance/M0_types.log" 2>&1
+cd "$root"
+bash work/m4-acceptance/control.sh
+bash work/m4-acceptance/audit.sh > outputs/m4-acceptance/audit-commands.log 2>&1
+bash work/m4-acceptance/kernel.sh > outputs/m4-acceptance/kernel-commands.log 2>&1
+python3 work/m4-acceptance/check-types.py outputs/m4-acceptance work/m4-acceptance/CompareTypes.lean > outputs/m4-acceptance/type-comparison.log
+python3 work/m4-acceptance/verify-a.py > outputs/m4-acceptance/audit-verification.log
+
+The build, audit and kernel traces are produced by set -x in the respective scripts.

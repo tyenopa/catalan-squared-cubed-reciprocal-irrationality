@@ -1,0 +1,37 @@
+name: Lean Build and Strict Audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Elan and pinned Lean toolchain
+        run: |
+          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Fetch Mathlib precompiled cache
+        run: lake exe cache get
+
+      - name: Build Lean project
+        run: lake build
+
+      - name: Run strict audit (zero sorry, standard 3 axioms only)
+        run: python3 scripts/audit.py --strict --output-dir reports/ci
+
+      - name: Compile generated Audit.lean
+        run: lake env lean Audit.lean
+
+      - name: Run independent audit checks
+        run: |
+          lake env lean audit/Audit.lean
+          lake env lean audit/CompareTypes.lean
+          lake env lean audit/ProjectAxioms.lean

@@ -1,0 +1,8 @@
+Export rows: 6742164
+Unique declaration names: 48472
+Requested project roots: 1622
+Private-name project roots: 360
+Independent export axiom inventory: ['Classical.choice', 'Quot.sound', 'propext']
+Roots missing: []
+Public and T1–T3 present: ['CatalanIrrationality.T1_integer_linear_form_factorization', 'CatalanIrrationality.T2_unbounded_odd_exponential_decay', 'CatalanIrrationality.T3_irrational_xi_and_S', 'irrational_sum_inv_catalan_cube', 'irrational_sum_inv_catalan_sq', 'summable_inv_catalan_cube', 'summable_inv_catalan_sq']
+Mathlib dependency witnesses present: ['Irrational', 'Real.log', 'catalan']

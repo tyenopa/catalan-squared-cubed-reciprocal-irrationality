@@ -1,0 +1,927 @@
+⚠ [5870/5890] Built CatalanIrrationalityLean.Defs (85s)
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Combinatorics.Enumerative.Catalan.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Data.Nat.Factorial.DoubleFactorial` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Data.Nat.Choose.Central` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Data.Nat.Digits.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Data.Nat.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Data.Rat.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Algebra.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Algebra.Polynomial.Degree.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Algebra.Polynomial.Eval.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.NumberTheory.Padics.PadicVal.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.NumberTheory.Real.Irrational` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5871/5890] Ran CatalanIrrationalityLean.Defs:irArts
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Combinatorics.Enumerative.Catalan.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Data.Nat.Factorial.DoubleFactorial` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Data.Nat.Choose.Central` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Data.Nat.Digits.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Data.Nat.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Data.Rat.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Algebra.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Algebra.Polynomial.Degree.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Algebra.Polynomial.Eval.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Algebra.Group.ForwardDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.NumberTheory.Padics.PadicVal.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.NumberTheory.Real.Irrational` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Defs.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5872/5890] Built CatalanIrrationalityLean.Mertens (113s)
+warning: CatalanIrrationalityLean/Mertens.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Mertens.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Mertens.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Mertens.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Mertens.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Mertens.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Mertens.lean:1175:18: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1178:76: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1227:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1236:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1257:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1261:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1300:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1308:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1329:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1335:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1344:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1370:15: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: CatalanIrrationalityLean/Mertens.lean:1481:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1481:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1482:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1482:54: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1529:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Mertens.lean:1404:5: Variable name `hsupp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hsupp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5873/5890] Ran CatalanIrrationalityLean.Mertens:irArts
+warning: CatalanIrrationalityLean/Mertens.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Mertens.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Mertens.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Mertens.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Mertens.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Mertens.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5874/5890] Built CatalanIrrationalityLean.Numerical (119s)
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5875/5890] Ran CatalanIrrationalityLean.Numerical:irArts
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Analysis.Calculus.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Numerical.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5876/5890] Built CatalanIrrationalityLean.Approximants (160s)
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Algebra.Polynomial.Derivative` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Algebra.Polynomial.Div` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Algebra.Polynomial.FieldDivision` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean:531:37: This simp argument is unused:
+  Nat.cast_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [qCoeff, bTerm, Int.cast_mul, Int.cast_pow, Int.cast_neg, Int.cast_one, Int.cast_natCast,
+    Int.cast_prod, Nat.cast_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:531:51: This simp argument is unused:
+  Nat.cast_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [qCoeff, bTerm, Int.cast_mul, Int.cast_pow, Int.cast_neg, Int.cast_one, Int.cast_natCast,
+    Int.cast_prod, Nat.cast_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:741:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: CatalanIrrationalityLean/Approximants.lean:853:10: This simp argument is unused:
+  Polynomial.natDegree_X_sub_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:857:59: This simp argument is unused:
+  Polynomial.natDegree_X_sub_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:860:61: This simp argument is unused:
+  Polynomial.natDegree_X_sub_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:887:14: This simp argument is unused:
+  Polynomial.derivative_X_sub_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:893:14: This simp argument is unused:
+  Polynomial.derivative_X_sub_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:921:33: This simp argument is unused:
+  Polynomial.derivative_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [localJet, Polynomial.derivative_sub, Polynomial.derivative_mul, Polynomial.derivative_add,
+    Polynomial.derivative_pow, Polynomial.derivative_C, Polynomial.derivative_X, zero_add, zero_mul, sub_zero, mul_one,
+    eval_sub, eval_add, eval_mul, eval_pow, eval_C, eval_X, eval_natCast, sub_self, mul_zero, zero_mul, add_zero,
+    Nat.cast_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:922:64: This simp argument is unused:
+  eval_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [localJet, Polynomial.derivative_sub, Polynomial.derivative_mul, Polynomial.derivative_add,
+    Polynomial.derivative_pow, Polynomial.derivative_C, Polynomial.derivative_X, Polynomial.derivative_zero, zero_add,
+    zero_mul, sub_zero, mul_one, eval_sub, eval_add, eval_mul, eval_pow, eval_C, eval_X, sub_self, mul_zero, zero_mul,
+    add_zero, Nat.cast_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:949:20: This simp argument is unused:
+  Polynomial.coeff_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [localJet, Polynomial.coeff_X, Polynomial.coeff_C]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:949:62: This simp argument is unused:
+  Polynomial.coeff_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [localJet, Polynomial.coeff_sub, Polynomial.coeff_X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:951:75: This simp argument is unused:
+  Polynomial.coeff_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:953:32: This simp argument is unused:
+  Polynomial.coeff_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Polynomial.coeff_X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:956:12: This simp argument is unused:
+  Polynomial.coeff_X_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Polynomial.coeff_X, Polynomial.coeff_C]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:956:56: This simp argument is unused:
+  Polynomial.coeff_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Polynomial.coeff_X_mul, Polynomial.coeff_X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:1080:40: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Approximants.lean:1080:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Approximants.lean:1191:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: CatalanIrrationalityLean/Approximants.lean:2246:31: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: CatalanIrrationalityLean/Approximants.lean:2247:41: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: CatalanIrrationalityLean/Approximants.lean:2248:41: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: CatalanIrrationalityLean/Approximants.lean:2000:43: This simp argument is unused:
+  Polynomial.derivative_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Polynomial.derivative_sub, Polynomial.derivative_X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:2040:16: This simp argument is unused:
+  Polynomial.derivative_X_sub_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:2048:101: This simp argument is unused:
+  Polynomial.one_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Polynomial.add_comp, Polynomial.mul_comp, Polynomial.C_comp, Polynomial.X_comp,
+    Polynomial.derivative_add, Polynomial.derivative_mul, Polynomial.derivative_sub, Polynomial.derivative_C,
+    Polynomial.derivative_X, Polynomial.derivative_one, Polynomial.derivative_zero, eval_add, eval_mul, eval_sub,
+    eval_C, eval_X, eval_one, eval_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:2050:62: This simp argument is unused:
+  Polynomial.derivative_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Polynomial.add_comp, Polynomial.mul_comp, Polynomial.C_comp, Polynomial.X_comp,
+    Polynomial.one_comp, Polynomial.derivative_add, Polynomial.derivative_mul, Polynomial.derivative_sub,
+    Polynomial.derivative_C, Polynomial.derivative_X, Polynomial.derivative_zero, eval_add, eval_mul, eval_sub, eval_C,
+    eval_X, eval_one, eval_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:2050:89: This simp argument is unused:
+  Polynomial.derivative_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Polynomial.add_comp, Polynomial.mul_comp, Polynomial.C_comp, Polynomial.X_comp,
+    Polynomial.one_comp, Polynomial.derivative_add, Polynomial.derivative_mul, Polynomial.derivative_sub,
+    Polynomial.derivative_C, Polynomial.derivative_X, Polynomial.derivative_one, eval_add, eval_mul, eval_sub, eval_C,
+    eval_X, eval_one, eval_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:2055:31: This simp argument is unused:
+  Polynomial.one_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Polynomial.add_comp, Polynomial.mul_comp, Polynomial.pow_comp, Polynomial.C_comp,
+    Polynomial.X_comp, Polynomial.derivative_add, Polynomial.derivative_mul, Polynomial.derivative_pow,
+    Polynomial.derivative_sub, Polynomial.derivative_C, Polynomial.derivative_X, Polynomial.derivative_one,
+    Polynomial.derivative_zero, eval_add, eval_mul, eval_pow, eval_sub, eval_C, eval_X, eval_one, eval_zero,
+    eval_natCast, Nat.cast_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:2057:12: This simp argument is unused:
+  Polynomial.derivative_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Polynomial.add_comp, Polynomial.mul_comp, Polynomial.pow_comp, Polynomial.C_comp,
+    Polynomial.X_comp, Polynomial.one_comp, Polynomial.derivative_add, Polynomial.derivative_mul,
+    Polynomial.derivative_pow, Polynomial.derivative_sub, Polynomial.derivative_C, Polynomial.derivative_X,
+    Polynomial.derivative_zero, eval_add, eval_mul, eval_pow, eval_sub, eval_C, eval_X, eval_one, eval_zero,
+    eval_natCast, Nat.cast_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:2057:39: This simp argument is unused:
+  Polynomial.derivative_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Polynomial.add_comp, Polynomial.mul_comp, Polynomial.pow_comp, Polynomial.C_comp,
+    Polynomial.X_comp, Polynomial.one_comp, Polynomial.derivative_add, Polynomial.derivative_mul,
+    Polynomial.derivative_pow, Polynomial.derivative_sub, Polynomial.derivative_C, Polynomial.derivative_X,
+    Polynomial.derivative_one, eval_add, eval_mul, eval_pow, eval_sub, eval_C, eval_X, eval_one, eval_zero,
+    eval_natCast, Nat.cast_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:2058:49: This simp argument is unused:
+  eval_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Polynomial.add_comp, Polynomial.mul_comp, Polynomial.pow_comp, Polynomial.C_comp,
+    Polynomial.X_comp, Polynomial.one_comp, Polynomial.derivative_add, Polynomial.derivative_mul,
+    Polynomial.derivative_pow, Polynomial.derivative_sub, Polynomial.derivative_C, Polynomial.derivative_X,
+    Polynomial.derivative_one, Polynomial.derivative_zero, eval_add, eval_mul, eval_pow, eval_sub, eval_C, eval_X,
+    eval_one, eval_zero, Nat.cast_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:2137:43: This simp argument is unused:
+  Polynomial.derivative_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Polynomial.derivative_sub, Polynomial.derivative_X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:2181:16: This simp argument is unused:
+  Polynomial.derivative_X_sub_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:2193:101: This simp argument is unused:
+  Polynomial.one_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Polynomial.add_comp, Polynomial.mul_comp, Polynomial.C_comp, Polynomial.X_comp,
+    Polynomial.derivative_add, Polynomial.derivative_mul, Polynomial.derivative_sub, Polynomial.derivative_C,
+    Polynomial.derivative_X, Polynomial.derivative_one, Polynomial.derivative_zero, eval_add, eval_mul, eval_sub,
+    eval_C, eval_X, eval_one, eval_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:2200:31: This simp argument is unused:
+  Polynomial.one_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Polynomial.add_comp, Polynomial.mul_comp, Polynomial.pow_comp, Polynomial.C_comp,
+    Polynomial.X_comp, Polynomial.derivative_add, Polynomial.derivative_mul, Polynomial.derivative_pow,
+    Polynomial.derivative_sub, Polynomial.derivative_C, Polynomial.derivative_X, Polynomial.derivative_one,
+    Polynomial.derivative_zero, eval_add, eval_mul, eval_pow, eval_sub, eval_C, eval_X, eval_one, eval_zero,
+    eval_natCast, Nat.cast_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:2203:49: This simp argument is unused:
+  eval_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Polynomial.add_comp, Polynomial.mul_comp, Polynomial.pow_comp, Polynomial.C_comp,
+    Polynomial.X_comp, Polynomial.one_comp, Polynomial.derivative_add, Polynomial.derivative_mul,
+    Polynomial.derivative_pow, Polynomial.derivative_sub, Polynomial.derivative_C, Polynomial.derivative_X,
+    Polynomial.derivative_one, Polynomial.derivative_zero, eval_add, eval_mul, eval_pow, eval_sub, eval_C, eval_X,
+    eval_one, eval_zero, Nat.cast_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Approximants.lean:1920:101: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Approximants.lean:2229:18: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Approximants.lean:1920:101: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Approximants.lean:2229:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [5877/5890] Ran CatalanIrrationalityLean.Approximants:irArts
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Algebra.Polynomial.Derivative` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Algebra.Polynomial.Div` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Algebra.Polynomial.FieldDivision` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Approximants.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5878/5890] Built CatalanIrrationalityLean.Denominator (109s)
+warning: CatalanIrrationalityLean/Denominator.lean: imports `Mathlib.Data.Nat.Digits.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Denominator.lean:238:43: Variable name `hodd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hodd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5879/5890] Ran CatalanIrrationalityLean.Denominator:irArts
+warning: CatalanIrrationalityLean/Denominator.lean: imports `Mathlib.Data.Nat.Digits.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5880/5890] Built CatalanIrrationalityLean.Analytic (117s)
+warning: CatalanIrrationalityLean/Analytic.lean: imports `Mathlib.Analysis.Calculus.Taylor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Analytic.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Analytic.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Analytic.lean:42:8: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:49:8: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:42:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Analytic.lean:49:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Analytic.lean:72:8: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:72:8: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Analytic.lean:116:48: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:117:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:123:50: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:124:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:124:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:130:50: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:131:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:158:55: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:158:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Analytic.lean:191:4: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:191:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Analytic.lean:219:61: This simp argument is unused:
+  Nat.zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.mul_zero, pow_zero, inv_one, mul_one, Finset.Ico_self, Finset.prod_empty, Nat.cast_zero,
+    zero_add, div_self hw]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Analytic.lean:236:8: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:236:12: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:236:12: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:313:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:313:39: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:326:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:326:39: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:327:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:490:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:500:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:718:4: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:718:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Analytic.lean:757:2: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:757:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Analytic.lean:880:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:880:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:888:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:888:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: CatalanIrrationalityLean/Analytic.lean:1137:63: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: CatalanIrrationalityLean/Analytic.lean:1143:61: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CatalanIrrationalityLean/Analytic.lean:1186:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:1186:61: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:1187:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:1197:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:1197:80: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:1196:69: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:1196:69: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Analytic.lean:1235:12: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:1235:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Analytic.lean:1261:37: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:1261:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:1268:37: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:1268:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:1269:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:1336:30: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [analyticTriangle, tsum_fintype]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Analytic.lean:1385:2: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:1385:6: Unused tactic linter: `simp [pow_succ]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:1385:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:1476:10: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:1476:14: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:1476:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:1934:4: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:1934:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Analytic.lean:1960:44: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:1961:4: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Analytic.lean:1953:52: This simp argument is unused:
+  Rat.cast_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [R_rat, hp, Rat.cast_mul, Rat.cast_neg, Rat.cast_natCast, Case.D, neg_mul, one_mul, abs_neg,
+    abs_mul, abs_of_nonneg (by positivity : (0 : ℝ) ≤ Nat.factorial (4 * n))]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Analytic.lean:2010:2: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:2010:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Analytic.lean:2035:4: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:2035:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: CatalanIrrationalityLean/Analytic.lean:2111:13: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [add_zero, Real.one_rpow, mul_one, sub_zero, smul_eq_mul, analyticBinCoeff, div_eq_mul_inv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Analytic.lean:2111:67: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zero_add, add_zero, Real.one_rpow, mul_one, sub_zero, analyticBinCoeff, div_eq_mul_inv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Analytic.lean:2202:2: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:2202:6: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:2202:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:2261:4: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:2261:8: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:2267:4: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:2267:8: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:2261:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: CatalanIrrationalityLean/Analytic.lean:2267:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [5881/5890] Ran CatalanIrrationalityLean.Analytic:irArts
+warning: CatalanIrrationalityLean/Analytic.lean: imports `Mathlib.Analysis.Calculus.Taylor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Analytic.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CatalanIrrationalityLean/Analytic.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5882/5890] Built CatalanIrrationalityLean.Arithmetic (185s)
+warning: CatalanIrrationalityLean/Arithmetic.lean:486:29: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Arithmetic.lean:614:49: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:637:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: CatalanIrrationalityLean/Arithmetic.lean:712:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: CatalanIrrationalityLean/Arithmetic.lean:722:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: CatalanIrrationalityLean/Arithmetic.lean:851:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: CatalanIrrationalityLean/Arithmetic.lean:1011:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: CatalanIrrationalityLean/Arithmetic.lean:1278:6: Unused tactic linter: `push_cast at this` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: CatalanIrrationalityLean/Arithmetic.lean:1649:53: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CatalanIrrationalityLean/Arithmetic.lean:2104:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2136:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2226:67: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2236:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2287:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2307:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2334:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2351:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2454:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2467:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2467:71: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2501:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2501:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2514:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2671:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2671:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2711:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: CatalanIrrationalityLean/Arithmetic.lean:2733:27: This simp argument is unused:
+  Nat.cast_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zero_add, Finset.Icc_self, Finset.sum_singleton, inv_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CatalanIrrationalityLean/Arithmetic.lean:2733:91: This simp argument is unused:
+  inv_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.cast_zero, zero_add, Finset.Icc_self, Finset.sum_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [5884/5890] Built CatalanIrrationalityLean.Theorem (73s)
+✔ [5886/5890] Built CatalanIrrationalityLean.Main (80s)
+✔ [5888/5890] Built CatalanIrrationalityLean (91s)
+Build completed successfully (5890 jobs).
+      796.34 real       364.37 user       136.94 sys
+          1479147520  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             7593172  page reclaims
+             4253498  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+              263205  voluntary context switches
+             9850760  involuntary context switches
+         43702436806  instructions retired
+         22413326764  cycles elapsed
+           226567616  peak memory footprint

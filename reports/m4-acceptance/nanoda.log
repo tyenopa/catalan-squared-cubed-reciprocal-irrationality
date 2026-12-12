@@ -1,0 +1,61 @@
+$ nanoda_bin <workdir>/outputs/m4-acceptance/nanoda-config.json
+theorem summable_inv_catalan_sq :
+  Summable (fun (m : Nat) => HPow.hPow (Inv.inv (Nat.cast (catalan m))) (OfNat.ofNat 2))
+    (SummationFilter.unconditional Nat) :=
+  _
+
+theorem irrational_sum_inv_catalan_sq :
+  Irrational
+    (tsum (fun (m : Nat) => HPow.hPow (Inv.inv (Nat.cast (catalan m))) (OfNat.ofNat 2))
+      (SummationFilter.unconditional Nat)) :=
+  _
+
+theorem summable_inv_catalan_cube :
+  Summable (fun (m : Nat) => HPow.hPow (Inv.inv (Nat.cast (catalan m))) (OfNat.ofNat 3))
+    (SummationFilter.unconditional Nat) :=
+  _
+
+theorem irrational_sum_inv_catalan_cube :
+  Irrational
+    (tsum (fun (m : Nat) => HPow.hPow (Inv.inv (Nat.cast (catalan m))) (OfNat.ofNat 3))
+      (SummationFilter.unconditional Nat)) :=
+  _
+
+theorem CatalanIrrationality.T1_integer_linear_form_factorization (c : CatalanIrrationality.Case) (n : Nat)
+  (hn : LE.le (OfNat.ofNat 1) n) :
+  Eq
+    (HSub.hSub (HMul.hMul (Int.cast (CatalanIrrationality.qLin c n)) (CatalanIrrationality.xi_sum c))
+      (Int.cast (CatalanIrrationality.pLin c n)))
+    (HMul.hMul (Real.exp (HMul.hMul (Neg.neg (Nat.cast n)) (CatalanIrrationality.E_arith c n)))
+      (HDiv.hDiv (HMul.hMul (Nat.cast (CatalanIrrationality.gcdCoeff c n)) (CatalanIrrationality.L_val c n))
+        (HPow.hPow (Nat.cast (Nat.factorial n)) (CatalanIrrationality.Case.M c)))) :=
+  _
+
+theorem CatalanIrrationality.T2_unbounded_odd_exponential_decay (c : CatalanIrrationality.Case) (δ : Real)
+  (a._@._internal._hyg.0 : LT.lt (OfNat.ofNat 0) δ) :
+  Exists
+    (fun (n : Nat) =>
+    And (LE.le (OfNat.ofNat 1) n)
+      (And (Odd n)
+        (And
+          (Ne
+            (HSub.hSub (HMul.hMul (Int.cast (CatalanIrrationality.qLin c n)) (CatalanIrrationality.xi_sum c))
+              (Int.cast (CatalanIrrationality.pLin c n))) (OfNat.ofNat 0))
+          (LT.lt
+            (abs
+              (HSub.hSub (HMul.hMul (Int.cast (CatalanIrrationality.qLin c n)) (CatalanIrrationality.xi_sum c))
+                (Int.cast (CatalanIrrationality.pLin c n)))) δ)))) :=
+  _
+
+theorem CatalanIrrationality.T3_irrational_xi_and_S (c : CatalanIrrationality.Case) :
+  And (Irrational (CatalanIrrationality.xi_sum c)) (Irrational (CatalanIrrationality.S_sum c)) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 48472 declarations with no errors
+exit=0 wall_s=57.286 user_s=46.303 sys_s=4.219 darwin_child_maxrss_bytes=1157988352

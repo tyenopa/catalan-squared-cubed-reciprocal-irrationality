@@ -1,0 +1,28 @@
++ file <elan_toolchains>/leanprover--lean4---v4.36.0/bin/leanexport <elan_toolchains>/leanprover--lean4---v4.36.0/bin/nanoda_bin
+<elan_toolchains>/leanprover--lean4---v4.36.0/bin/leanexport: Mach-O 64-bit executable arm64
+<elan_toolchains>/leanprover--lean4---v4.36.0/bin/nanoda_bin: Mach-O 64-bit executable arm64
++ shasum -a 256 <elan_toolchains>/leanprover--lean4---v4.36.0/bin/leanexport <elan_toolchains>/leanprover--lean4---v4.36.0/bin/nanoda_bin
+f636fac376b5e32381aa32aa90e4a51e4092176b2a9ad28bc7d7c74d61237897  <elan_toolchains>/leanprover--lean4---v4.36.0/bin/leanexport
+85daddc584afe0d8fa28e18d4c566219bc3c8ddd8b0d43b90285a8f5b35faf2c  <elan_toolchains>/leanprover--lean4---v4.36.0/bin/nanoda_bin
++ lean --version
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
++ nanoda_bin --help
++ sed -n 1,6p
+nanoda_bin 0.4.17
+
+A type checker for the Lean 4 programming language and theorem prover
+
+get more help at https://github.com/ammkrn/nanoda_lib
+
++ leanexport Init -- sorryAx
++ python3 - <workdir>/work/m4-acceptance
++ set +e
++ nanoda_bin <workdir>/work/m4-acceptance/disallowed.json
+Error: export file declares unpermitted axiom "sorryAx"
+
+run with `-h` or `--help` for help
++ code=1
++ set -e
++ printf 'Negative control (sorryAx present) exit: %d\n' 1
+Negative control (sorryAx present) exit: 1
++ test 1 -ne 0
